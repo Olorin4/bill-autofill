@@ -108,7 +108,7 @@ The user chose approach 1.
 
 - **TypeScript on Node 26**, one npm package, ESM. Matches KelevoTMS, so its
   patterns carry over.
-- **Server:** a small HTTP server (Hono or Fastify) with two endpoints:
+- **Server:** Express 5, the framework KelevoTMS runs in production, with two endpoints:
   `POST /api/extract` (multipart upload → fields, warnings, metrics) and
   `POST /api/submit` (validates the corrected form → final record).
 - **Web:** Vite + React single page: upload (file picker and drag-and-drop, one PDF
@@ -285,7 +285,7 @@ customer data or internal URLs.
 
 ## Left to the builder
 
-- Hono vs Fastify; exact component structure of the page; PDF rasterizer library
+- Exact component structure of the page; PDF rasterizer library
   (pdf-parse/pdfjs as in KelevoTMS, or mupdf).
 - Exact pixel caps and target resolution, tuned with the benchmark.
 - Which non-Claude models the benchmark includes (at least one Gemini and one GPT

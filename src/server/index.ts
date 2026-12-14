@@ -1,5 +1,5 @@
-import { serve } from "@hono/node-server";
-import { serveStatic } from "@hono/node-server/serve-static";
+import { resolve } from "node:path";
+import express from "express";
 import { createClaudeExtractor } from "../extract/claude";
 import { createApp } from "./app";
 import { readConfig } from "./config";
@@ -28,12 +28,17 @@ const app = createApp({
 });
 
 if (process.env.NODE_ENV === "production") {
-  app.use("/*", serveStatic({ root: "./dist/web" }));
-  app.get("*", serveStatic({ path: "./dist/web/index.html" }));
+  const webRoot = resolve("dist/web");
+  app.use(express.static(webRoot));
+  app.get("/{*page}", (_req, res) => res.sendFile(resolve(webRoot, "index.html")));
 }
 
-serve({ fetch: app.fetch, hostname: host, port }, () =>
+app.listen(port, host, (err) => {
+  if (err) {
+    console.error(err.message);
+    process.exit(1);
+  }
   console.log(
     `Bill Autofill on http://${host}:${port} (model ${model}${fallbackModel ? ` → ${fallbackModel} on failed checks` : ""}, effort ${effort})`,
-  ),
-);
+  );
+});
