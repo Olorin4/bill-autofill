@@ -4,6 +4,7 @@ import { extractBill, submitForm } from "./api";
 import { BillForm } from "./BillForm";
 import { BillPreview } from "./BillPreview";
 import { clearFieldFeedback } from "./feedback";
+import { ReadingLock } from "./ReadingLock";
 import { UploadPanel } from "./UploadPanel";
 
 const EMPTY: FormFields = { fullName: "", address: "", postalCode: "", city: "", supplyNumber: "" };
@@ -92,7 +93,11 @@ export function App() {
 
       {message && <p className="banner">{message}</p>}
 
-      {stage === "upload" && <UploadPanel files={files} onChange={setFiles} onSubmit={read} busy={busy} />}
+      {stage === "upload" && (
+        <ReadingLock busy={busy}>
+          <UploadPanel files={files} onChange={setFiles} onSubmit={read} busy={busy} />
+        </ReadingLock>
+      )}
 
       {stage === "review" && (
         <div className="columns">

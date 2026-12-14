@@ -63,3 +63,23 @@ button:disabled { cursor: default; opacity: 0.5; }
 .done pre { background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 14px; overflow: auto; }
 
 .metrics { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 0.85rem; color: var(--muted); }
+
+/* Reading overlay, ported from KelevoTMS's form lock */
+.reading-lock { position: relative; min-width: 0; margin: 0; padding: 0; border: 0; max-width: 560px; }
+.reading-lock .locked { pointer-events: none; user-select: none; }
+.reading-overlay {
+  position: absolute; inset: 0; z-index: 10; display: flex; align-items: center; justify-content: center;
+  border-radius: 10px; background: rgb(255 255 255 / 0.6); backdrop-filter: blur(2px);
+}
+.reading-pill {
+  display: inline-flex; align-items: center; gap: 10px; max-width: calc(100% - 24px); padding: 8px 16px;
+  border: 1px solid var(--line); border-radius: 999px; background: rgb(255 255 255 / 0.95);
+  box-shadow: 0 1px 2px rgb(0 0 0 / 0.06); font-size: 0.85rem; font-weight: 500;
+}
+.reading-seconds { color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.spinner {
+  flex: none; width: 16px; height: 16px; border-radius: 50%;
+  border: 2px solid #c9d8ee; border-top-color: var(--accent); animation: spin 0.8s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .spinner { animation-duration: 2.4s; } }
