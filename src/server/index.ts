@@ -23,6 +23,8 @@ const app = createApp({
   extract: createClaudeExtractor({ model, effort }),
   fallback: fallbackModel ? createClaudeExtractor({ model: fallbackModel, effort }) : undefined,
   effort,
+  // Local-only server: accept only local Host names (blocks DNS rebinding).
+  allowedHosts: ["127.0.0.1", "localhost", "::1"].includes(host) ? ["localhost", "127.0.0.1", "[::1]"] : undefined,
 });
 
 if (process.env.NODE_ENV === "production") {

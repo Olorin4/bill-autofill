@@ -3,15 +3,18 @@ import { ExtractionError, type Extractor } from "../src/extract/claude";
 import { createApp } from "../src/server/app";
 import { fakeExtractor, tinyJpeg } from "./helpers/fakes";
 
+/** The header the app's own page sends; a plain cross-site form cannot. */
+const CLIENT = { "x-bill-autofill": "1" };
+
 async function postFiles(app: ReturnType<typeof createApp>, files: { name: string; bytes: Uint8Array; type: string }[]) {
   const form = new FormData();
   for (const f of files) form.append("files", new File([Buffer.from(f.bytes)], f.name, { type: f.type }));
-  return app.request("/api/extract", { method: "POST", body: form });
+  return app.request("/api/extract", { method: "POST", body: form, headers: CLIENT });
 }
 
 const json = (body: unknown) => ({
   method: "POST",
-  headers: { "content-type": "application/json" },
+  headers: { "content-type": "application/json", ...CLIENT },
   body: JSON.stringify(body),
 });
 
@@ -37,7 +40,7 @@ test("rejects bad file before calling the model", async () => {
 
 test("extract without files returns 400", async () => {
   const app = createApp({ extract: fakeExtractor().extract, effort: "low" });
-  const res = await app.request("/api/extract", { method: "POST", body: new FormData() });
+  const res = await app.request("/api/extract", { method: "POST", body: new FormData(), headers: CLIENT });
   expect(res.status).toBe(400);
 });
 
@@ -73,7 +76,7 @@ test("submit returns 200 with normalized record", async () => {
 test("submit rejects a body that is not the form", async () => {
   const app = createApp({ extract: fakeExtractor().extract, effort: "low" });
   expect((await app.request("/api/submit", json({ fullName: 3 }))).status).toBe(400);
-  expect((await app.request("/api/submit", { method: "POST", headers: { "content-type": "application/json" }, body: "{" })).status).toBe(400);
+  expect((await app.request("/api/submit", { method: "POST", headers: { "content-type": "application/json", ...CLIENT }, body: "{" })).status).toBe(400);
 });
 
 test("rejects an oversized upload before reading it", async () => {
@@ -84,5 +87,25 @@ test("rejects an oversized upload before reading it", async () => {
   const res = await postFiles(app, [{ name: "big.jpg", bytes: big, type: "image/jpeg" }]);
   expect(res.status).toBe(413);
   expect((await res.json()).error).toMatch(/40 MB/);
+  expect(calls.count).toBe(0);
+});
+
+test("a request without the app's header is refused before the model is called", async () => {
+  const { extract, calls } = fakeExtractor();
+  const app = createApp({ extract, effort: "low" });
+  const form = new FormData();
+  form.append("files", new File([await tinyJpeg()], "a.jpg", { type: "image/jpeg" }));
+  const res = await app.request("/api/extract", { method: "POST", body: form });
+  expect(res.status).toBe(403);
+  expect(calls.count).toBe(0);
+});
+
+test("a foreign Host is refused when the server is local-only (DNS rebinding)", async () => {
+  const { extract, calls } = fakeExtractor();
+  const app = createApp({ extract, effort: "low", allowedHosts: ["localhost", "127.0.0.1"] });
+  const ok = await app.request("http://127.0.0.1:3000/api/submit", json({ ...good }));
+  expect(ok.status).toBe(200);
+  const res = await app.request("http://evil.example/api/submit", json({ ...good }));
+  expect(res.status).toBe(403);
   expect(calls.count).toBe(0);
 });

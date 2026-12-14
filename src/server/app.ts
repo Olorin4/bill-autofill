@@ -8,6 +8,9 @@ import { validateFields } from "../extract/validate";
 
 const MANUAL_FILL = "Δεν ήταν δυνατή η ανάγνωση του λογαριασμού· συμπληρώστε τη φόρμα χειροκίνητα.";
 const BAD_FORM = "Μη έγκυρα δεδομένα φόρμας.";
+const FORBIDDEN = "Μη επιτρεπτό αίτημα.";
+/** Sent by the app's own page. A cross-site form cannot set it without a CORS preflight, which this server never approves. */
+export const CLIENT_HEADER = "x-bill-autofill";
 const TOO_LARGE = "Το σύνολο των αρχείων πρέπει να είναι έως 40 MB.";
 /** Multipart headers and boundaries on top of the files themselves. */
 const MULTIPART_OVERHEAD = 1024 * 1024;
@@ -20,8 +23,23 @@ const FormBody = z.object({
   supplyNumber: z.string(),
 });
 
-export function createApp(deps: ExtractDeps) {
+export interface AppDeps extends ExtractDeps {
+  /** Hostnames accepted in the Host header; undefined = any. Blocks DNS rebinding on a local-only server. */
+  allowedHosts?: string[];
+}
+
+export function createApp(deps: AppDeps) {
   const app = new Hono();
+
+  // Every API call spends the owner's key: refuse anything that isn't the app's own page.
+  app.use("/api/*", async (c, next) => {
+    if (c.req.header(CLIENT_HEADER) !== "1") return c.json({ error: FORBIDDEN }, 403);
+    if (deps.allowedHosts) {
+      const hostname = (c.req.header("host") ?? new URL(c.req.url).host).replace(/:\d+$/, "");
+      if (!deps.allowedHosts.includes(hostname)) return c.json({ error: FORBIDDEN }, 403);
+    }
+    await next();
+  });
 
   // Stop reading an oversized upload before it is buffered, not after.
   const uploadLimit = bodyLimit({
