@@ -25,6 +25,13 @@
         "outputPerMTok": 0.5
       },
       "source": "OpenRouter models API (read 2026-12-14)"
+    },
+    "google/gemini-3.5-flash-lite": {
+      "price": {
+        "inputPerMTok": 0.3,
+        "outputPerMTok": 2.5
+      },
+      "source": "OpenRouter models API (read 2026-12-14)"
     }
   },
   "runs": [
@@ -1526,6 +1533,381 @@
       "outputTokens": 1905,
       "usd": 0.012099450000000001,
       "eur": 0.01125111586386461,
+      "error": null
+    },
+    {
+      "model": "google/gemini-3.5-flash-lite",
+      "bill": "logariasmos_1",
+      "variant": "original",
+      "fields": {
+        "fullName": "ΠΑΠΑΔΑΚΗΣ ΝΙΚΟΛΑΟΣ",
+        "address": "ΛΕΥΚΑΔΟΣ 27",
+        "postalCode": "11362",
+        "city": "ΑΘΗΝΑ",
+        "supplyNumber": "1 00527419-03 6"
+      },
+      "correct": {
+        "fullName": true,
+        "address": true,
+        "postalCode": true,
+        "city": true,
+        "supplyNumber": true
+      },
+      "latencyMs": 4172,
+      "inputTokens": 3995,
+      "outputTokens": 267,
+      "usd": 0.001866,
+      "eur": 0.0017351683094662452,
+      "error": null
+    },
+    {
+      "model": "google/gemini-3.5-flash-lite",
+      "bill": "logariasmos_1",
+      "variant": "blurry",
+      "fields": {
+        "fullName": "ΠΑΠΑΔΑΚΗΣ ΝΙΚΟΛΑΟΣ",
+        "address": "ΛΕΥΚΑΔΟΣ 27",
+        "postalCode": "11362",
+        "city": "ΑΘΗΝΑ",
+        "supplyNumber": "1 00527419-03 6"
+      },
+      "correct": {
+        "fullName": true,
+        "address": true,
+        "postalCode": true,
+        "city": true,
+        "supplyNumber": true
+      },
+      "latencyMs": 3318,
+      "inputTokens": 3995,
+      "outputTokens": 267,
+      "usd": 0.001866,
+      "eur": 0.0017351683094662452,
+      "error": null
+    },
+    {
+      "model": "google/gemini-3.5-flash-lite",
+      "bill": "logariasmos_1",
+      "variant": "exif",
+      "fields": {
+        "fullName": "ΠΑΠΑΔΑΚΗΣ ΝΙΚΟΛΑΟΣ",
+        "address": "ΛΕΥΚΑΔΟΣ 27",
+        "postalCode": "11362",
+        "city": "ΑΘΗΝΑ",
+        "supplyNumber": "1 00527419-03 6"
+      },
+      "correct": {
+        "fullName": true,
+        "address": true,
+        "postalCode": true,
+        "city": true,
+        "supplyNumber": true
+      },
+      "latencyMs": 4220,
+      "inputTokens": 3995,
+      "outputTokens": 266,
+      "usd": 0.0018635,
+      "eur": 0.001732843593081644,
+      "error": null
+    },
+    {
+      "model": "google/gemini-3.5-flash-lite",
+      "bill": "logariasmos_1",
+      "variant": "lowres",
+      "fields": {
+        "fullName": "ΠΑΠΑΔΑΚΗΣ ΝΙΚΟΛΑΟΣ",
+        "address": "ΛΕΥΚΑΔΟΣ 27",
+        "postalCode": "11362",
+        "city": "ΑΘΗΝΑ",
+        "supplyNumber": "1 00527419-03 6"
+      },
+      "correct": {
+        "fullName": true,
+        "address": true,
+        "postalCode": true,
+        "city": true,
+        "supplyNumber": true
+      },
+      "latencyMs": 2957,
+      "inputTokens": 3995,
+      "outputTokens": 266,
+      "usd": 0.0018635,
+      "eur": 0.001732843593081644,
+      "error": null
+    },
+    {
+      "model": "google/gemini-3.5-flash-lite",
+      "bill": "logariasmos_1",
+      "variant": "phone",
+      "fields": {
+        "fullName": "ΠΑΠΑΔΑΚΗΣ ΝΙΚΟΛΑΟΣ",
+        "address": "ΛΕΥΚΑΔΟΣ 27",
+        "postalCode": "11362",
+        "city": "ΑΘΗΝΑ",
+        "supplyNumber": "1 00527419-03 6"
+      },
+      "correct": {
+        "fullName": true,
+        "address": true,
+        "postalCode": true,
+        "city": true,
+        "supplyNumber": true
+      },
+      "latencyMs": 4010,
+      "inputTokens": 4039,
+      "outputTokens": 267,
+      "usd": 0.0018792000000000001,
+      "eur": 0.0017474428119769391,
+      "error": null
+    },
+    {
+      "model": "google/gemini-3.5-flash-lite",
+      "bill": "logariasmos_2",
+      "variant": "original",
+      "fields": {
+        "fullName": "ΚΑΡΑΓΙΑΝΝΗ ΜΑΡΙΑ",
+        "address": "ΣΜΥΡΝΗΣ 22",
+        "postalCode": "13561",
+        "city": "ΑΓΙΟΙ ΑΝΑΡΓΥΡΟΙ",
+        "supplyNumber": "1 07214837-09"
+      },
+      "correct": {
+        "fullName": true,
+        "address": true,
+        "postalCode": true,
+        "city": true,
+        "supplyNumber": true
+      },
+      "latencyMs": 3375,
+      "inputTokens": 4019,
+      "outputTokens": 295,
+      "usd": 0.0019432,
+      "eur": 0.0018069555514227266,
+      "error": null
+    },
+    {
+      "model": "google/gemini-3.5-flash-lite",
+      "bill": "logariasmos_2",
+      "variant": "blurry",
+      "fields": {
+        "fullName": "ΚΑΡΑΓΙΑΝΝΗ ΜΑΡΙΑ",
+        "address": "ΣΜΥΡΝΗΣ 22",
+        "postalCode": "13561",
+        "city": "ΑΓΙΟΙ ΑΝΑΡΓΥΡΟΙ",
+        "supplyNumber": "1 07214837-09"
+      },
+      "correct": {
+        "fullName": true,
+        "address": true,
+        "postalCode": true,
+        "city": true,
+        "supplyNumber": true
+      },
+      "latencyMs": 4043,
+      "inputTokens": 4019,
+      "outputTokens": 295,
+      "usd": 0.0019432,
+      "eur": 0.0018069555514227266,
+      "error": null
+    },
+    {
+      "model": "google/gemini-3.5-flash-lite",
+      "bill": "logariasmos_2",
+      "variant": "exif",
+      "fields": {
+        "fullName": "ΚΑΡΑΓΙΑΝΝΗ ΜΑΡΙΑ",
+        "address": "ΣΜΥΡΝΗΣ 22",
+        "postalCode": "13561",
+        "city": "ΑΓΙΟΙ ΑΝΑΡΓΥΡΟΙ",
+        "supplyNumber": "1 07214837-09"
+      },
+      "correct": {
+        "fullName": true,
+        "address": true,
+        "postalCode": true,
+        "city": true,
+        "supplyNumber": true
+      },
+      "latencyMs": 3453,
+      "inputTokens": 4019,
+      "outputTokens": 295,
+      "usd": 0.0019432,
+      "eur": 0.0018069555514227266,
+      "error": null
+    },
+    {
+      "model": "google/gemini-3.5-flash-lite",
+      "bill": "logariasmos_2",
+      "variant": "lowres",
+      "fields": {
+        "fullName": "ΚΑΡΑΓΙΑΝΝΗ ΜΑΡΙΑ",
+        "address": "ΣΜΥΡΝΗΣ 22",
+        "postalCode": "13561",
+        "city": "ΑΓΙΟΙ ΑΝΑΡΓΥΡΟΙ",
+        "supplyNumber": "1 07214837-09"
+      },
+      "correct": {
+        "fullName": true,
+        "address": true,
+        "postalCode": true,
+        "city": true,
+        "supplyNumber": true
+      },
+      "latencyMs": 3630,
+      "inputTokens": 4019,
+      "outputTokens": 270,
+      "usd": 0.0018807000000000001,
+      "eur": 0.0017488376418076997,
+      "error": null
+    },
+    {
+      "model": "google/gemini-3.5-flash-lite",
+      "bill": "logariasmos_2",
+      "variant": "phone",
+      "fields": {
+        "fullName": "ΚΑΡΑΓΙΑΝΝΗ ΜΑΡΙΑ",
+        "address": "ΣΜΥΡΝΗΣ 22",
+        "postalCode": "13561",
+        "city": "ΑΓΙΟΙ ΑΝΑΡΓΥΡΟΙ",
+        "supplyNumber": "1 07214837-09"
+      },
+      "correct": {
+        "fullName": true,
+        "address": true,
+        "postalCode": true,
+        "city": true,
+        "supplyNumber": true
+      },
+      "latencyMs": 4119,
+      "inputTokens": 4039,
+      "outputTokens": 295,
+      "usd": 0.0019492,
+      "eur": 0.0018125348707457693,
+      "error": null
+    },
+    {
+      "model": "google/gemini-3.5-flash-lite",
+      "bill": "logariasmos_3",
+      "variant": "original",
+      "fields": {
+        "fullName": "ΓΕΩΡΓΙΑΔΗΣ ΑΝΔΡΕΑΣ",
+        "address": "ΜΑΚΕΔΟΝΙΑΣ 41",
+        "postalCode": "55134",
+        "city": "ΚΑΛΑΜΑΡΙΑ",
+        "supplyNumber": "2 21849307-02 5"
+      },
+      "correct": {
+        "fullName": false,
+        "address": true,
+        "postalCode": true,
+        "city": true,
+        "supplyNumber": true
+      },
+      "latencyMs": 4501,
+      "inputTokens": 5111,
+      "outputTokens": 280,
+      "usd": 0.0022333,
+      "eur": 0.0020767156406918358,
+      "error": null
+    },
+    {
+      "model": "google/gemini-3.5-flash-lite",
+      "bill": "logariasmos_3",
+      "variant": "blurry",
+      "fields": {
+        "fullName": "ΓΕΩΡΓΙΑΔΗΣ ΚΩΝΣΤΑΝΤΙΝΟΣ",
+        "address": "ΜΑΚΕΔΟΝΙΑΣ 41",
+        "postalCode": "55134",
+        "city": "ΘΕΣΣΑΛΟΝΙΚΗ",
+        "supplyNumber": "2 21849307-02 5"
+      },
+      "correct": {
+        "fullName": true,
+        "address": true,
+        "postalCode": true,
+        "city": true,
+        "supplyNumber": true
+      },
+      "latencyMs": 4938,
+      "inputTokens": 5111,
+      "outputTokens": 282,
+      "usd": 0.0022383000000000004,
+      "eur": 0.0020813650734610384,
+      "error": null
+    },
+    {
+      "model": "google/gemini-3.5-flash-lite",
+      "bill": "logariasmos_3",
+      "variant": "exif",
+      "fields": {
+        "fullName": "ΓΕΩΡΓΙΑΔΗΣ ΑΝΔΡΕΑΣ",
+        "address": "ΜΑΚΕΔΟΝΙΑΣ 41",
+        "postalCode": "55134",
+        "city": "ΚΑΛΑΜΑΡΙΑ",
+        "supplyNumber": "2 21849307-02 5"
+      },
+      "correct": {
+        "fullName": false,
+        "address": true,
+        "postalCode": true,
+        "city": true,
+        "supplyNumber": true
+      },
+      "latencyMs": 5219,
+      "inputTokens": 5111,
+      "outputTokens": 280,
+      "usd": 0.0022333,
+      "eur": 0.0020767156406918358,
+      "error": null
+    },
+    {
+      "model": "google/gemini-3.5-flash-lite",
+      "bill": "logariasmos_3",
+      "variant": "lowres",
+      "fields": {
+        "fullName": "ΓΕΩΡΓΙΑΔΗΣ ΚΩΝΣΤΑΝΤΙΝΟΣ",
+        "address": "ΜΑΚΕΔΟΝΙΑΣ 41",
+        "postalCode": "55134",
+        "city": "ΚΑΛΑΜΑΡΙΑ",
+        "supplyNumber": "2 21849307-02 5"
+      },
+      "correct": {
+        "fullName": true,
+        "address": true,
+        "postalCode": true,
+        "city": true,
+        "supplyNumber": true
+      },
+      "latencyMs": 3042,
+      "inputTokens": 5111,
+      "outputTokens": 280,
+      "usd": 0.0022333,
+      "eur": 0.0020767156406918358,
+      "error": null
+    },
+    {
+      "model": "google/gemini-3.5-flash-lite",
+      "bill": "logariasmos_3",
+      "variant": "phone",
+      "fields": {
+        "fullName": "ΓΕΩΡΓΙΑΔΗΣ ΑΝΔΡΕΑΣ",
+        "address": "ΜΑΚΕΔΟΝΙΑΣ 41",
+        "postalCode": "55134",
+        "city": "ΘΕΣΣΑΛΟΝΙΚΗ",
+        "supplyNumber": "2 21849307-02 5"
+      },
+      "correct": {
+        "fullName": false,
+        "address": true,
+        "postalCode": true,
+        "city": true,
+        "supplyNumber": true
+      },
+      "latencyMs": 4729,
+      "inputTokens": 5141,
+      "outputTokens": 282,
+      "usd": 0.0022473000000000003,
+      "eur": 0.002089734052445602,
       "error": null
     },
     {

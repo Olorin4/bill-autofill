@@ -145,14 +145,17 @@ fields per model, scored against answers written down before any model ran.
 | Claude Sonnet 5.5 | 74/75 | 4.7 s | 0.0226 |
 | Claude Haiku 5.5 | 75/75 | 6.9 s | 0.0015 |
 | Gemini 3.8 Flash (via OpenRouter) | 75/75 | 14.1 s | 0.0084 |
+| Gemini 3.5 Flash-Lite (via OpenRouter) | 72/75 | 4.0 s | 0.0019 |
 | GPT-6 Luna (via OpenRouter) | 75/75 | 6.4 s | 0.0010 |
 | **Haiku 5.5 → Opus 5.5 on failed checks** | **75/75** | 6.9 s | **0.0015** |
 
-On this set, accuracy does not separate the models: three distinct bills are too
+On this set, accuracy barely separates the models: three distinct bills are too
 few. Cost does. Opus costs about 30 times more than Haiku for the same score.
 Haiku reads every bill. Opus is kept for the bills where a check fails, which
 happened 0 times in 15 here. Sonnet's one miss is bill 3's name on one photo
-variant: it kept the father's name.
+variant: it kept the father's name. Gemini 3.5 Flash-Lite is the fastest, but on
+bill 3 it returned the father's name as the first name (ΓΕΩΡΓΙΑΔΗΣ ΑΝΔΡΕΑΣ) in 3
+of 5 runs: a wrong value that looks right and that no check can catch.
 
 The city is scored in the nominative only (ΘΕΣΣΑΛΟΝΙΚΗ, not the ΘΕΣΣΑΛΟΝΙΚΗΣ the
 bill prints).

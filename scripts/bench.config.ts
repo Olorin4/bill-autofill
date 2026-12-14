@@ -1,14 +1,16 @@
 /**
  * Models compared by `npm run bench`. Claude models go through the Anthropic API;
  * the others through OpenRouter. Non-Claude IDs were picked on 2026-12-14 from
- * OpenRouter's models list: the newest Gemini Flash, and OpenAI's low-cost tier,
- * both with image input and structured outputs.
+ * OpenRouter's models list: the newest Gemini Flash, Gemini 3.5 Flash-Lite (the
+ * cheapest Gemini tier), and OpenAI's low-cost tier, all with image input and
+ * structured outputs.
  */
 export const BENCH_MODELS: { id: string; provider: "anthropic" | "openrouter" }[] = [
   { id: "claude-opus-5-5", provider: "anthropic" },
   { id: "claude-sonnet-5-5", provider: "anthropic" },
   { id: "claude-haiku-5-5", provider: "anthropic" },
   { id: "google/gemini-3.8-flash", provider: "openrouter" },
+  { id: "google/gemini-3.5-flash-lite", provider: "openrouter" },
   { id: "openai/gpt-6-luna", provider: "openrouter" },
 ];
 
