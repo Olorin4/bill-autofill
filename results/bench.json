@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-12-14T16:39:08.927Z",
+  "runAt": "2026-12-14T21:33:19.636Z",
   "effort": "low",
   "fxSource": "ECB euro reference rate USD/EUR, 2026-12-14",
   "prices": {
@@ -46,11 +46,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 4776,
-      "inputTokens": 9276,
-      "outputTokens": 369,
-      "usd": 0.044484,
-      "eur": 0.04136507346103776,
+      "latencyMs": 5236,
+      "inputTokens": 9570,
+      "outputTokens": 330,
+      "usd": 0.04488,
+      "eur": 0.04173330853635857,
       "error": null
     },
     {
@@ -71,11 +71,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 4746,
-      "inputTokens": 9276,
-      "outputTokens": 369,
-      "usd": 0.044484,
-      "eur": 0.04136507346103776,
+      "latencyMs": 6102,
+      "inputTokens": 9570,
+      "outputTokens": 330,
+      "usd": 0.04488,
+      "eur": 0.04173330853635857,
       "error": null
     },
     {
@@ -96,11 +96,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 4450,
-      "inputTokens": 9276,
-      "outputTokens": 369,
-      "usd": 0.044484,
-      "eur": 0.04136507346103776,
+      "latencyMs": 10048,
+      "inputTokens": 9570,
+      "outputTokens": 330,
+      "usd": 0.04488,
+      "eur": 0.04173330853635857,
       "error": null
     },
     {
@@ -121,11 +121,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 3896,
-      "inputTokens": 3876,
-      "outputTokens": 369,
-      "usd": 0.022884,
-      "eur": 0.021279523898084438,
+      "latencyMs": 3890,
+      "inputTokens": 4170,
+      "outputTokens": 327,
+      "usd": 0.02322,
+      "eur": 0.021591965780174822,
       "error": null
     },
     {
@@ -146,11 +146,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 5264,
-      "inputTokens": 9852,
-      "outputTokens": 369,
-      "usd": 0.046788,
-      "eur": 0.04350753208108611,
+      "latencyMs": 5388,
+      "inputTokens": 10146,
+      "outputTokens": 330,
+      "usd": 0.047184,
+      "eur": 0.04387576715640692,
       "error": null
     },
     {
@@ -171,11 +171,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 4839,
-      "inputTokens": 9420,
-      "outputTokens": 430,
-      "usd": 0.04628,
-      "eur": 0.04303514971173517,
+      "latencyMs": 6016,
+      "inputTokens": 9714,
+      "outputTokens": 422,
+      "usd": 0.047296,
+      "eur": 0.04397991445043705,
       "error": null
     },
     {
@@ -196,11 +196,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 5951,
-      "inputTokens": 9420,
-      "outputTokens": 495,
-      "usd": 0.04758,
-      "eur": 0.04424400223172773,
+      "latencyMs": 6914,
+      "inputTokens": 9714,
+      "outputTokens": 422,
+      "usd": 0.047296,
+      "eur": 0.04397991445043705,
       "error": null
     },
     {
@@ -221,11 +221,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 6344,
-      "inputTokens": 9420,
-      "outputTokens": 430,
-      "usd": 0.04628,
-      "eur": 0.04303514971173517,
+      "latencyMs": 5372,
+      "inputTokens": 9714,
+      "outputTokens": 422,
+      "usd": 0.047296,
+      "eur": 0.04397991445043705,
       "error": null
     },
     {
@@ -246,11 +246,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 4601,
-      "inputTokens": 3948,
-      "outputTokens": 434,
-      "usd": 0.024472,
-      "eur": 0.022756183745583042,
+      "latencyMs": 4287,
+      "inputTokens": 4242,
+      "outputTokens": 422,
+      "usd": 0.025408,
+      "eur": 0.023626557559977685,
       "error": null
     },
     {
@@ -271,11 +271,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 8164,
-      "inputTokens": 9996,
-      "outputTokens": 430,
-      "usd": 0.048584,
-      "eur": 0.045177608331783525,
+      "latencyMs": 6705,
+      "inputTokens": 10290,
+      "outputTokens": 431,
+      "usd": 0.04978,
+      "eur": 0.04628975265017668,
       "error": null
     },
     {
@@ -286,7 +286,7 @@
         "fullName": "ΓΕΩΡΓΙΑΔΗΣ ΚΩΝΣΤΑΝΤΙΝΟΣ",
         "address": "ΜΑΚΕΔΟΝΙΑΣ 41",
         "postalCode": "55134",
-        "city": "ΘΕΣΣΑΛΟΝΙΚΗΣ",
+        "city": "ΘΕΣΣΑΛΟΝΙΚΗ",
         "supplyNumber": "2 21849307-02 5"
       },
       "correct": {
@@ -296,11 +296,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 7401,
-      "inputTokens": 13095,
+      "latencyMs": 9291,
+      "inputTokens": 13389,
       "outputTokens": 605,
-      "usd": 0.06448,
-      "eur": 0.05995908499163102,
+      "usd": 0.065656,
+      "eur": 0.06105263157894738,
       "error": null
     },
     {
@@ -311,7 +311,7 @@
         "fullName": "ΓΕΩΡΓΙΑΔΗΣ ΚΩΝΣΤΑΝΤΙΝΟΣ",
         "address": "ΜΑΚΕΔΟΝΙΑΣ 41",
         "postalCode": "55134",
-        "city": "ΘΕΣΣΑΛΟΝΙΚΗΣ",
+        "city": "ΘΕΣΣΑΛΟΝΙΚΗ",
         "supplyNumber": "2 21849307-02 5"
       },
       "correct": {
@@ -321,11 +321,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 8103,
-      "inputTokens": 13095,
-      "outputTokens": 673,
-      "usd": 0.06584,
-      "eur": 0.061223730704854006,
+      "latencyMs": 7586,
+      "inputTokens": 13389,
+      "outputTokens": 584,
+      "usd": 0.065236,
+      "eur": 0.060662079226334396,
       "error": null
     },
     {
@@ -336,7 +336,7 @@
         "fullName": "ΓΕΩΡΓΙΑΔΗΣ ΚΩΝΣΤΑΝΤΙΝΟΣ",
         "address": "ΜΑΚΕΔΟΝΙΑΣ 41",
         "postalCode": "55134",
-        "city": "ΘΕΣΣΑΛΟΝΙΚΗΣ",
+        "city": "ΘΕΣΣΑΛΟΝΙΚΗ",
         "supplyNumber": "2 21849307-02 5"
       },
       "correct": {
@@ -346,11 +346,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 6665,
-      "inputTokens": 13095,
-      "outputTokens": 544,
-      "usd": 0.06326,
-      "eur": 0.0588246233959457,
+      "latencyMs": 10471,
+      "inputTokens": 13389,
+      "outputTokens": 629,
+      "usd": 0.066136,
+      "eur": 0.06149897712479078,
       "error": null
     },
     {
@@ -371,11 +371,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 4967,
-      "inputTokens": 4887,
-      "outputTokens": 463,
-      "usd": 0.028808,
-      "eur": 0.02678817184303515,
+      "latencyMs": 4872,
+      "inputTokens": 5181,
+      "outputTokens": 476,
+      "usd": 0.030244,
+      "eur": 0.028123488934350013,
       "error": null
     },
     {
@@ -386,7 +386,7 @@
         "fullName": "ΓΕΩΡΓΙΑΔΗΣ ΚΩΝΣΤΑΝΤΙΝΟΣ",
         "address": "ΜΑΚΕΔΟΝΙΑΣ 41",
         "postalCode": "55134",
-        "city": "ΘΕΣΣΑΛΟΝΙΚΗΣ",
+        "city": "ΘΕΣΣΑΛΟΝΙΚΗ",
         "supplyNumber": "2 21849307-02 5"
       },
       "correct": {
@@ -396,11 +396,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 7085,
-      "inputTokens": 13959,
-      "outputTokens": 583,
-      "usd": 0.067496,
-      "eur": 0.06276362283801377,
+      "latencyMs": 8570,
+      "inputTokens": 14253,
+      "outputTokens": 544,
+      "usd": 0.067892,
+      "eur": 0.06313185791333457,
       "error": null
     },
     {
@@ -421,11 +421,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 4784,
-      "inputTokens": 9276,
-      "outputTokens": 415,
-      "usd": 0.022702,
-      "eur": 0.021110284545285476,
+      "latencyMs": 3789,
+      "inputTokens": 9570,
+      "outputTokens": 327,
+      "usd": 0.02241,
+      "eur": 0.02083875767156407,
       "error": null
     },
     {
@@ -446,11 +446,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 4257,
-      "inputTokens": 9276,
-      "outputTokens": 413,
-      "usd": 0.022682,
-      "eur": 0.021091686814208668,
+      "latencyMs": 3463,
+      "inputTokens": 9570,
+      "outputTokens": 381,
+      "usd": 0.02295,
+      "eur": 0.021340896410637907,
       "error": null
     },
     {
@@ -471,11 +471,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 5440,
-      "inputTokens": 9276,
-      "outputTokens": 363,
-      "usd": 0.022182,
-      "eur": 0.020626743537288453,
+      "latencyMs": 4734,
+      "inputTokens": 9570,
+      "outputTokens": 327,
+      "usd": 0.02241,
+      "eur": 0.02083875767156407,
       "error": null
     },
     {
@@ -496,11 +496,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 3624,
-      "inputTokens": 3876,
-      "outputTokens": 459,
-      "usd": 0.012342,
-      "eur": 0.011476659847498606,
+      "latencyMs": 3033,
+      "inputTokens": 4170,
+      "outputTokens": 389,
+      "usd": 0.01223,
+      "eur": 0.011372512553468477,
       "error": null
     },
     {
@@ -521,11 +521,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 5090,
-      "inputTokens": 9852,
-      "outputTokens": 445,
-      "usd": 0.024154,
-      "eur": 0.022460479821461782,
+      "latencyMs": 4662,
+      "inputTokens": 10146,
+      "outputTokens": 410,
+      "usd": 0.024392,
+      "eur": 0.022681792821275807,
       "error": null
     },
     {
@@ -546,11 +546,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 4715,
-      "inputTokens": 9420,
-      "outputTokens": 439,
-      "usd": 0.02323,
-      "eur": 0.021601264645713224,
+      "latencyMs": 6177,
+      "inputTokens": 9714,
+      "outputTokens": 518,
+      "usd": 0.024608,
+      "eur": 0.02288264831690534,
       "error": null
     },
     {
@@ -571,11 +571,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 4765,
-      "inputTokens": 9420,
-      "outputTokens": 470,
-      "usd": 0.02354,
-      "eur": 0.021889529477403757,
+      "latencyMs": 4649,
+      "inputTokens": 9714,
+      "outputTokens": 434,
+      "usd": 0.023768,
+      "eur": 0.02210154361167938,
       "error": null
     },
     {
@@ -596,11 +596,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 4790,
-      "inputTokens": 9420,
-      "outputTokens": 448,
-      "usd": 0.02332,
-      "eur": 0.021684954435558863,
+      "latencyMs": 4051,
+      "inputTokens": 9714,
+      "outputTokens": 427,
+      "usd": 0.023698,
+      "eur": 0.022036451552910546,
       "error": null
     },
     {
@@ -621,11 +621,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 4424,
-      "inputTokens": 3948,
-      "outputTokens": 440,
-      "usd": 0.012296,
-      "eur": 0.011433885066021946,
+      "latencyMs": 4602,
+      "inputTokens": 4242,
+      "outputTokens": 552,
+      "usd": 0.014004,
+      "eur": 0.013022131299981404,
       "error": null
     },
     {
@@ -646,11 +646,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 5790,
-      "inputTokens": 9996,
-      "outputTokens": 439,
-      "usd": 0.024382,
-      "eur": 0.022672493955737404,
+      "latencyMs": 4178,
+      "inputTokens": 10290,
+      "outputTokens": 456,
+      "usd": 0.02514,
+      "eur": 0.02337734796354845,
       "error": null
     },
     {
@@ -661,7 +661,7 @@
         "fullName": "ΓΕΩΡΓΙΑΔΗΣ ΚΩΝΣΤΑΝΤΙΝΟΣ",
         "address": "ΜΑΚΕΔΟΝΙΑΣ 41",
         "postalCode": "55134",
-        "city": "ΘΕΣΣΑΛΟΝΙΚΗΣ",
+        "city": "ΘΕΣΣΑΛΟΝΙΚΗ",
         "supplyNumber": "2 21849307-02 5"
       },
       "correct": {
@@ -671,72 +671,22 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 6396,
-      "inputTokens": 13095,
-      "outputTokens": 685,
-      "usd": 0.03304,
-      "eur": 0.03072345173888786,
+      "latencyMs": 6565,
+      "inputTokens": 13389,
+      "outputTokens": 644,
+      "usd": 0.033218,
+      "eur": 0.030888971545471454,
       "error": null
     },
     {
       "model": "claude-sonnet-5-5",
       "bill": "logariasmos_3",
       "variant": "blurry",
-      "fields": {
-        "fullName": "ΓΕΩΡΓΙΑΔΗΣ ΚΩΝΣΤΑΝΤΙΝΟΣ",
-        "address": "ΜΑΚΕΔΟΝΙΑΣ 41",
-        "postalCode": "55134",
-        "city": "ΘΕΣΣΑΛΟΝΙΚΗΣ",
-        "supplyNumber": "2 21849307-02 5"
-      },
-      "correct": {
-        "fullName": true,
-        "address": true,
-        "postalCode": true,
-        "city": true,
-        "supplyNumber": true
-      },
-      "latencyMs": 5860,
-      "inputTokens": 13095,
-      "outputTokens": 676,
-      "usd": 0.03295,
-      "eur": 0.030639761949042218,
-      "error": null
-    },
-    {
-      "model": "claude-sonnet-5-5",
-      "bill": "logariasmos_3",
-      "variant": "exif",
-      "fields": {
-        "fullName": "ΓΕΩΡΓΙΑΔΗΣ ΚΩΝΣΤΑΝΤΙΝΟΣ",
-        "address": "ΜΑΚΕΔΟΝΙΑΣ 41",
-        "postalCode": "55134",
-        "city": "ΘΕΣΣΑΛΟΝΙΚΗΣ",
-        "supplyNumber": "2 21849307-02 5"
-      },
-      "correct": {
-        "fullName": true,
-        "address": true,
-        "postalCode": true,
-        "city": true,
-        "supplyNumber": true
-      },
-      "latencyMs": 9586,
-      "inputTokens": 13095,
-      "outputTokens": 769,
-      "usd": 0.03388,
-      "eur": 0.03150455644411382,
-      "error": null
-    },
-    {
-      "model": "claude-sonnet-5-5",
-      "bill": "logariasmos_3",
-      "variant": "lowres",
       "fields": {
         "fullName": "ΓΕΩΡΓΙΑΔΗΣ ΑΝΔΡΕΑΣ-ΚΩΝΣΤΑΝΤΙΝΟΣ",
         "address": "ΜΑΚΕΔΟΝΙΑΣ 41",
         "postalCode": "55134",
-        "city": "ΘΕΣΣΑΛΟΝΙΚΗΣ",
+        "city": "ΘΕΣΣΑΛΟΝΙΚΗ",
         "supplyNumber": "2 21849307-02 5"
       },
       "correct": {
@@ -746,11 +696,61 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 5145,
-      "inputTokens": 4887,
-      "outputTokens": 725,
-      "usd": 0.017024,
-      "eur": 0.01583038869257951,
+      "latencyMs": 5578,
+      "inputTokens": 13389,
+      "outputTokens": 649,
+      "usd": 0.033268,
+      "eur": 0.030935465873163474,
+      "error": null
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "bill": "logariasmos_3",
+      "variant": "exif",
+      "fields": {
+        "fullName": "ΓΕΩΡΓΙΑΔΗΣ ΚΩΝΣΤΑΝΤΙΝΟΣ",
+        "address": "ΜΑΚΕΔΟΝΙΑΣ 41",
+        "postalCode": "55134",
+        "city": "ΘΕΣΣΑΛΟΝΙΚΗ",
+        "supplyNumber": "2 21849307-02 5"
+      },
+      "correct": {
+        "fullName": true,
+        "address": true,
+        "postalCode": true,
+        "city": true,
+        "supplyNumber": true
+      },
+      "latencyMs": 5949,
+      "inputTokens": 13389,
+      "outputTokens": 605,
+      "usd": 0.032828,
+      "eur": 0.03052631578947369,
+      "error": null
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "bill": "logariasmos_3",
+      "variant": "lowres",
+      "fields": {
+        "fullName": "ΓΕΩΡΓΙΑΔΗΣ ΚΩΝΣΤΑΝΤΙΝΟΣ",
+        "address": "ΜΑΚΕΔΟΝΙΑΣ 41",
+        "postalCode": "55134",
+        "city": "ΘΕΣΣΑΛΟΝΙΚΗ",
+        "supplyNumber": "2 21849307-02 5"
+      },
+      "correct": {
+        "fullName": true,
+        "address": true,
+        "postalCode": true,
+        "city": true,
+        "supplyNumber": true
+      },
+      "latencyMs": 5658,
+      "inputTokens": 5181,
+      "outputTokens": 641,
+      "usd": 0.016772,
+      "eur": 0.015596057281011717,
       "error": null
     },
     {
@@ -761,7 +761,7 @@
         "fullName": "ΓΕΩΡΓΙΑΔΗΣ ΚΩΝΣΤΑΝΤΙΝΟΣ",
         "address": "ΜΑΚΕΔΟΝΙΑΣ 41",
         "postalCode": "55134",
-        "city": "ΘΕΣΣΑΛΟΝΙΚΗΣ",
+        "city": "ΘΕΣΣΑΛΟΝΙΚΗ",
         "supplyNumber": "2 21849307-02 5"
       },
       "correct": {
@@ -771,11 +771,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 6446,
-      "inputTokens": 13959,
-      "outputTokens": 672,
-      "usd": 0.034638,
-      "eur": 0.032209410451924866,
+      "latencyMs": 5549,
+      "inputTokens": 14253,
+      "outputTokens": 508,
+      "usd": 0.033586,
+      "eur": 0.03123116979728473,
       "error": null
     },
     {
@@ -796,11 +796,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 6015,
-      "inputTokens": 9276,
-      "outputTokens": 998,
-      "usd": 0.0014265999999999999,
-      "eur": 0.0013265761577087596,
+      "latencyMs": 6646,
+      "inputTokens": 9570,
+      "outputTokens": 1108,
+      "usd": 0.001511,
+      "eur": 0.001405058582852892,
       "error": null
     },
     {
@@ -821,11 +821,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 5375,
-      "inputTokens": 9276,
-      "outputTokens": 973,
-      "usd": 0.0014141,
-      "eur": 0.0013149525757857542,
+      "latencyMs": 6066,
+      "inputTokens": 9570,
+      "outputTokens": 1174,
+      "usd": 0.001544,
+      "eur": 0.0014357448391296263,
       "error": null
     },
     {
@@ -846,11 +846,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 6817,
-      "inputTokens": 9276,
-      "outputTokens": 1137,
-      "usd": 0.0014961,
-      "eur": 0.0013912032732006697,
+      "latencyMs": 5962,
+      "inputTokens": 9570,
+      "outputTokens": 987,
+      "usd": 0.0014505,
+      "eur": 0.0013488004463455459,
       "error": null
     },
     {
@@ -871,11 +871,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 5697,
-      "inputTokens": 3876,
-      "outputTokens": 1094,
-      "usd": 0.0009346000000000001,
-      "eur": 0.0008690719732192673,
+      "latencyMs": 5823,
+      "inputTokens": 4170,
+      "outputTokens": 1126,
+      "usd": 0.00098,
+      "eur": 0.0009112888227636229,
       "error": null
     },
     {
@@ -896,11 +896,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 7156,
-      "inputTokens": 9852,
-      "outputTokens": 1097,
-      "usd": 0.0015337,
-      "eur": 0.00142616700762507,
+      "latencyMs": 6864,
+      "inputTokens": 10146,
+      "outputTokens": 1083,
+      "usd": 0.0015561,
+      "eur": 0.0014469964664310954,
       "error": null
     },
     {
@@ -921,11 +921,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 7334,
-      "inputTokens": 9420,
-      "outputTokens": 1451,
-      "usd": 0.0016675,
-      "eur": 0.0015505858285289195,
+      "latencyMs": 8607,
+      "inputTokens": 9714,
+      "outputTokens": 1637,
+      "usd": 0.0017899,
+      "eur": 0.0016644039427189884,
       "error": null
     },
     {
@@ -946,11 +946,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 7961,
-      "inputTokens": 9420,
-      "outputTokens": 1514,
-      "usd": 0.001699,
-      "eur": 0.0015798772549748931,
+      "latencyMs": 8133,
+      "inputTokens": 9714,
+      "outputTokens": 1736,
+      "usd": 0.0018394000000000001,
+      "eur": 0.00171043332713409,
       "error": null
     },
     {
@@ -971,11 +971,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 7973,
-      "inputTokens": 9420,
-      "outputTokens": 1448,
-      "usd": 0.001666,
-      "eur": 0.0015491909986981589,
+      "latencyMs": 8082,
+      "inputTokens": 9714,
+      "outputTokens": 1566,
+      "usd": 0.0017544000000000001,
+      "eur": 0.0016313929700576533,
       "error": null
     },
     {
@@ -996,11 +996,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 6339,
-      "inputTokens": 3948,
-      "outputTokens": 1327,
-      "usd": 0.0010582999999999999,
-      "eur": 0.0009840989399293285,
+      "latencyMs": 6602,
+      "inputTokens": 4242,
+      "outputTokens": 1408,
+      "usd": 0.0011282,
+      "eur": 0.0010490980100427748,
       "error": null
     },
     {
@@ -1021,11 +1021,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 8015,
-      "inputTokens": 9996,
-      "outputTokens": 1429,
-      "usd": 0.0017140999999999999,
-      "eur": 0.0015939185419378836,
+      "latencyMs": 7642,
+      "inputTokens": 10290,
+      "outputTokens": 1266,
+      "usd": 0.001662,
+      "eur": 0.0015454714524827972,
       "error": null
     },
     {
@@ -1036,7 +1036,7 @@
         "fullName": "ΓΕΩΡΓΙΑΔΗΣ ΚΩΝΣΤΑΝΤΙΝΟΣ",
         "address": "ΜΑΚΕΔΟΝΙΑΣ 41",
         "postalCode": "55134",
-        "city": "ΘΕΣΣΑΛΟΝΙΚΗΣ",
+        "city": "ΘΕΣΣΑΛΟΝΙΚΗ",
         "supplyNumber": "2 21849307-02 5"
       },
       "correct": {
@@ -1046,11 +1046,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 8609,
-      "inputTokens": 13095,
-      "outputTokens": 1544,
-      "usd": 0.0020815,
-      "eur": 0.0019355588618188582,
+      "latencyMs": 6933,
+      "inputTokens": 13389,
+      "outputTokens": 1199,
+      "usd": 0.0019384,
+      "eur": 0.0018024920959642927,
       "error": null
     },
     {
@@ -1061,7 +1061,7 @@
         "fullName": "ΓΕΩΡΓΙΑΔΗΣ ΚΩΝΣΤΑΝΤΙΝΟΣ",
         "address": "ΜΑΚΕΔΟΝΙΑΣ 41",
         "postalCode": "55134",
-        "city": "ΘΕΣΣΑΛΟΝΙΚΗΣ",
+        "city": "ΘΕΣΣΑΛΟΝΙΚΗ",
         "supplyNumber": "2 21849307-02 5"
       },
       "correct": {
@@ -1071,11 +1071,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 8714,
-      "inputTokens": 13095,
-      "outputTokens": 1704,
-      "usd": 0.0021615,
-      "eur": 0.0020099497861260926,
+      "latencyMs": 6526,
+      "inputTokens": 13389,
+      "outputTokens": 1303,
+      "usd": 0.0019904000000000002,
+      "eur": 0.0018508461967639952,
       "error": null
     },
     {
@@ -1086,7 +1086,7 @@
         "fullName": "ΓΕΩΡΓΙΑΔΗΣ ΚΩΝΣΤΑΝΤΙΝΟΣ",
         "address": "ΜΑΚΕΔΟΝΙΑΣ 41",
         "postalCode": "55134",
-        "city": "ΘΕΣΣΑΛΟΝΙΚΗΣ",
+        "city": "ΘΕΣΣΑΛΟΝΙΚΗ",
         "supplyNumber": "2 21849307-02 5"
       },
       "correct": {
@@ -1096,11 +1096,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 8973,
-      "inputTokens": 13095,
-      "outputTokens": 1739,
-      "usd": 0.002179,
-      "eur": 0.0020262228008183004,
+      "latencyMs": 8375,
+      "inputTokens": 13389,
+      "outputTokens": 1426,
+      "usd": 0.0020519,
+      "eur": 0.0019080342198251816,
       "error": null
     },
     {
@@ -1111,7 +1111,7 @@
         "fullName": "ΓΕΩΡΓΙΑΔΗΣ ΚΩΝΣΤΑΝΤΙΝΟΣ",
         "address": "ΜΑΚΕΔΟΝΙΑΣ 41",
         "postalCode": "55134",
-        "city": "ΘΕΣΣΑΛΟΝΙΚΗΣ",
+        "city": "ΘΕΣΣΑΛΟΝΙΚΗ",
         "supplyNumber": "2 21849307-02 5"
       },
       "correct": {
@@ -1121,11 +1121,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 8233,
-      "inputTokens": 4887,
-      "outputTokens": 1779,
-      "usd": 0.0013782,
-      "eur": 0.0012815696485028827,
+      "latencyMs": 8580,
+      "inputTokens": 5181,
+      "outputTokens": 1869,
+      "usd": 0.0014525999999999999,
+      "eur": 0.0013507532081086107,
       "error": null
     },
     {
@@ -1136,7 +1136,7 @@
         "fullName": "ΓΕΩΡΓΙΑΔΗΣ ΚΩΝΣΤΑΝΤΙΝΟΣ",
         "address": "ΜΑΚΕΔΟΝΙΑΣ 41",
         "postalCode": "55134",
-        "city": "ΘΕΣΣΑΛΟΝΙΚΗΣ",
+        "city": "ΘΕΣΣΑΛΟΝΙΚΗ",
         "supplyNumber": "2 21849307-02 5"
       },
       "correct": {
@@ -1146,11 +1146,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 8061,
-      "inputTokens": 13959,
-      "outputTokens": 1543,
-      "usd": 0.0021674,
-      "eur": 0.002015436116793751,
+      "latencyMs": 8159,
+      "inputTokens": 14253,
+      "outputTokens": 1542,
+      "usd": 0.0021963,
+      "eur": 0.0020423098381997396,
       "error": null
     },
     {
@@ -1171,11 +1171,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 12859,
-      "inputTokens": 3838,
-      "outputTokens": 1186,
-      "usd": 0.0080586,
-      "eur": 0.0074935837827785024,
+      "latencyMs": 9823,
+      "inputTokens": 3995,
+      "outputTokens": 865,
+      "usd": 0.006864,
+      "eur": 0.0063827413055607225,
       "error": null
     },
     {
@@ -1196,11 +1196,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 35522,
-      "inputTokens": 3838,
-      "outputTokens": 747,
-      "usd": 0.006247725,
-      "eur": 0.0058096754695927105,
+      "latencyMs": 19311,
+      "inputTokens": 3995,
+      "outputTokens": 1005,
+      "usd": 0.0074415,
+      "eur": 0.006919750790403571,
       "error": null
     },
     {
@@ -1221,11 +1221,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 8905,
-      "inputTokens": 3838,
-      "outputTokens": 724,
-      "usd": 0.0061528500000000005,
-      "eur": 0.005721452482797099,
+      "latencyMs": 7945,
+      "inputTokens": 3995,
+      "outputTokens": 905,
+      "usd": 0.007029,
+      "eur": 0.006536172586944393,
       "error": null
     },
     {
@@ -1246,11 +1246,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 8997,
-      "inputTokens": 3838,
-      "outputTokens": 990,
-      "usd": 0.007250100000000001,
-      "eur": 0.006741770503998513,
+      "latencyMs": 10181,
+      "inputTokens": 3995,
+      "outputTokens": 1320,
+      "usd": 0.008740875,
+      "eur": 0.008128022131299982,
       "error": null
     },
     {
@@ -1271,11 +1271,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 11736,
-      "inputTokens": 3882,
-      "outputTokens": 1194,
-      "usd": 0.0081279,
-      "eur": 0.007558024920959644,
+      "latencyMs": 8307,
+      "inputTokens": 4039,
+      "outputTokens": 714,
+      "usd": 0.006277425,
+      "eur": 0.005837293100241771,
       "error": null
     },
     {
@@ -1296,11 +1296,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 10126,
-      "inputTokens": 3862,
-      "outputTokens": 1028,
-      "usd": 0.00742665,
-      "eur": 0.006905941975079041,
+      "latencyMs": 15412,
+      "inputTokens": 4019,
+      "outputTokens": 1380,
+      "usd": 0.009008174999999998,
+      "eur": 0.008376580807141529,
       "error": null
     },
     {
@@ -1321,11 +1321,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 12613,
-      "inputTokens": 3862,
-      "outputTokens": 1440,
-      "usd": 0.00912615,
-      "eur": 0.008486284173330853,
+      "latencyMs": 16324,
+      "inputTokens": 4019,
+      "outputTokens": 1325,
+      "usd": 0.008781299999999999,
+      "eur": 0.00816561279523898,
       "error": null
     },
     {
@@ -1346,11 +1346,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 34268,
-      "inputTokens": 3862,
-      "outputTokens": 912,
-      "usd": 0.006948149999999999,
-      "eur": 0.0064609912590663935,
+      "latencyMs": 9884,
+      "inputTokens": 4019,
+      "outputTokens": 1255,
+      "usd": 0.00849255,
+      "eur": 0.007897108052817558,
       "error": null
     },
     {
@@ -1371,11 +1371,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 9623,
-      "inputTokens": 3862,
-      "outputTokens": 1219,
-      "usd": 0.008214525,
-      "eur": 0.007638576343686071,
+      "latencyMs": 8996,
+      "inputTokens": 4019,
+      "outputTokens": 1071,
+      "usd": 0.00773355,
+      "eur": 0.007191324158452669,
       "error": null
     },
     {
@@ -1396,11 +1396,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 35533,
-      "inputTokens": 3882,
-      "outputTokens": 1006,
-      "usd": 0.007352399999999999,
-      "eur": 0.006836897898456388,
+      "latencyMs": 11001,
+      "inputTokens": 4039,
+      "outputTokens": 1130,
+      "usd": 0.007993424999999998,
+      "eur": 0.00743297842663195,
       "error": null
     },
     {
@@ -1411,7 +1411,7 @@
         "fullName": "ΓΕΩΡΓΙΑΔΗΣ ΚΩΝΣΤΑΝΤΙΝΟΣ",
         "address": "ΜΑΚΕΔΟΝΙΑΣ 41",
         "postalCode": "55134",
-        "city": "ΘΕΣΣΑΛΟΝΙΚΗΣ",
+        "city": "ΘΕΣΣΑΛΟΝΙΚΗ",
         "supplyNumber": "2 21849307-02 5"
       },
       "correct": {
@@ -1421,11 +1421,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 19184,
-      "inputTokens": 4954,
-      "outputTokens": 2210,
-      "usd": 0.0132033,
-      "eur": 0.012277571136321368,
+      "latencyMs": 15460,
+      "inputTokens": 5111,
+      "outputTokens": 1719,
+      "usd": 0.01130745,
+      "eur": 0.010514645713222987,
       "error": null
     },
     {
@@ -1436,7 +1436,7 @@
         "fullName": "ΓΕΩΡΓΙΑΔΗΣ ΚΩΝΣΤΑΝΤΙΝΟΣ",
         "address": "ΜΑΚΕΔΟΝΙΑΣ 41",
         "postalCode": "55134",
-        "city": "ΘΕΣΣΑΛΟΝΙΚΗΣ",
+        "city": "ΘΕΣΣΑΛΟΝΙΚΗ",
         "supplyNumber": "2 21849307-02 5"
       },
       "correct": {
@@ -1446,11 +1446,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 16678,
-      "inputTokens": 4954,
-      "outputTokens": 2196,
-      "usd": 0.013145549999999999,
-      "eur": 0.012223870187837084,
+      "latencyMs": 15804,
+      "inputTokens": 5111,
+      "outputTokens": 1733,
+      "usd": 0.0113652,
+      "eur": 0.010568346661707273,
       "error": null
     },
     {
@@ -1471,11 +1471,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 17102,
-      "inputTokens": 4954,
-      "outputTokens": 1967,
-      "usd": 0.012200925,
-      "eur": 0.011345476101915566,
+      "latencyMs": 20505,
+      "inputTokens": 5111,
+      "outputTokens": 1317,
+      "usd": 0.0096492,
+      "eur": 0.008972661335317092,
       "error": null
     },
     {
@@ -1486,7 +1486,7 @@
         "fullName": "ΓΕΩΡΓΙΑΔΗΣ ΚΩΝΣΤΑΝΤΙΝΟΣ",
         "address": "ΜΑΚΕΔΟΝΙΑΣ 41",
         "postalCode": "55134",
-        "city": "ΘΕΣΣΑΛΟΝΙΚΗΣ",
+        "city": "ΘΕΣΣΑΛΟΝΙΚΗ",
         "supplyNumber": "2 21849307-02 5"
       },
       "correct": {
@@ -1496,11 +1496,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 13407,
-      "inputTokens": 4954,
-      "outputTokens": 1668,
-      "usd": 0.01096755,
-      "eur": 0.010198577273572625,
+      "latencyMs": 14075,
+      "inputTokens": 5111,
+      "outputTokens": 2104,
+      "usd": 0.012895575000000001,
+      "eur": 0.011991421796540823,
       "error": null
     },
     {
@@ -1511,7 +1511,7 @@
         "fullName": "ΓΕΩΡΓΙΑΔΗΣ ΚΩΝΣΤΑΝΤΙΝΟΣ",
         "address": "ΜΑΚΕΔΟΝΙΑΣ 41",
         "postalCode": "55134",
-        "city": "ΘΕΣΣΑΛΟΝΙΚΗΣ",
+        "city": "ΘΕΣΣΑΛΟΝΙΚΗ",
         "supplyNumber": "2 21849307-02 5"
       },
       "correct": {
@@ -1521,11 +1521,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 20349,
-      "inputTokens": 4984,
-      "outputTokens": 2276,
-      "usd": 0.0135003,
-      "eur": 0.012553747442811979,
+      "latencyMs": 16150,
+      "inputTokens": 5141,
+      "outputTokens": 1905,
+      "usd": 0.012099450000000001,
+      "eur": 0.01125111586386461,
       "error": null
     },
     {
@@ -1546,11 +1546,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 5849,
-      "inputTokens": 7853,
-      "outputTokens": 472,
-      "usd": 0.0010213000000000002,
-      "eur": 0.0009496931374372329,
+      "latencyMs": 8993,
+      "inputTokens": 7987,
+      "outputTokens": 371,
+      "usd": 0.0009842,
+      "eur": 0.0009151943462897527,
       "error": null
     },
     {
@@ -1571,11 +1571,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 5130,
-      "inputTokens": 7853,
-      "outputTokens": 435,
-      "usd": 0.0010028,
-      "eur": 0.0009324902361911848,
+      "latencyMs": 6126,
+      "inputTokens": 7987,
+      "outputTokens": 497,
+      "usd": 0.0010472,
+      "eur": 0.0009737771991817,
       "error": null
     },
     {
@@ -1596,11 +1596,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 7231,
-      "inputTokens": 7853,
-      "outputTokens": 495,
-      "usd": 0.0010328000000000002,
-      "eur": 0.0009603868328063979,
+      "latencyMs": 5564,
+      "inputTokens": 7987,
+      "outputTokens": 512,
+      "usd": 0.0010547,
+      "eur": 0.0009807513483355032,
       "error": null
     },
     {
@@ -1621,11 +1621,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 4781,
-      "inputTokens": 2889,
-      "outputTokens": 556,
-      "usd": 0.0005669000000000001,
-      "eur": 0.0005271526873721407,
+      "latencyMs": 4260,
+      "inputTokens": 3023,
+      "outputTokens": 559,
+      "usd": 0.0005817999999999999,
+      "eur": 0.0005410079970243631,
       "error": null
     },
     {
@@ -1646,11 +1646,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 6373,
-      "inputTokens": 8307,
-      "outputTokens": 580,
-      "usd": 0.0011207,
-      "eur": 0.0010421238608889717,
+      "latencyMs": 6590,
+      "inputTokens": 8441,
+      "outputTokens": 484,
+      "usd": 0.0010861,
+      "eur": 0.0010099497861260926,
       "error": null
     },
     {
@@ -1671,11 +1671,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 6922,
-      "inputTokens": 8005,
-      "outputTokens": 586,
-      "usd": 0.0010935,
-      "eur": 0.0010168309466245119,
+      "latencyMs": 6368,
+      "inputTokens": 8139,
+      "outputTokens": 512,
+      "usd": 0.0010699000000000001,
+      "eur": 0.0009948856239538778,
       "error": null
     },
     {
@@ -1696,11 +1696,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 5481,
-      "inputTokens": 8005,
-      "outputTokens": 568,
-      "usd": 0.0010845,
-      "eur": 0.001008461967639948,
+      "latencyMs": 5634,
+      "inputTokens": 8139,
+      "outputTokens": 626,
+      "usd": 0.0011269000000000001,
+      "eur": 0.0010478891575227823,
       "error": null
     },
     {
@@ -1721,11 +1721,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 7336,
-      "inputTokens": 8005,
-      "outputTokens": 601,
-      "usd": 0.001101,
-      "eur": 0.0010238050957783152,
+      "latencyMs": 6136,
+      "inputTokens": 8139,
+      "outputTokens": 576,
+      "usd": 0.0011019,
+      "eur": 0.0010246419936767715,
       "error": null
     },
     {
@@ -1746,11 +1746,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 6851,
-      "inputTokens": 2967,
-      "outputTokens": 812,
-      "usd": 0.0007027,
-      "eur": 0.0006534312813836712,
+      "latencyMs": 5717,
+      "inputTokens": 3101,
+      "outputTokens": 620,
+      "usd": 0.0006201000000000001,
+      "eur": 0.0005766226520364517,
       "error": null
     },
     {
@@ -1771,11 +1771,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 7400,
-      "inputTokens": 8457,
-      "outputTokens": 776,
-      "usd": 0.0012337000000000001,
-      "eur": 0.0011472010414729406,
+      "latencyMs": 6061,
+      "inputTokens": 8591,
+      "outputTokens": 587,
+      "usd": 0.0011526,
+      "eur": 0.0010717872419564814,
       "error": null
     },
     {
@@ -1786,7 +1786,7 @@
         "fullName": "ΓΕΩΡΓΙΑΔΗΣ ΚΩΝΣΤΑΝΤΙΝΟΣ",
         "address": "ΜΑΚΕΔΟΝΙΑΣ 41",
         "postalCode": "55134",
-        "city": "ΘΕΣΣΑΛΟΝΙΚΗΣ",
+        "city": "ΘΕΣΣΑΛΟΝΙΚΗ",
         "supplyNumber": "2 21849307-02 5"
       },
       "correct": {
@@ -1796,11 +1796,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 8731,
-      "inputTokens": 11408,
-      "outputTokens": 637,
-      "usd": 0.0014593,
-      "eur": 0.0013569834480193417,
+      "latencyMs": 7793,
+      "inputTokens": 11542,
+      "outputTokens": 721,
+      "usd": 0.0015147000000000001,
+      "eur": 0.0014084991631021018,
       "error": null
     },
     {
@@ -1811,7 +1811,7 @@
         "fullName": "ΓΕΩΡΓΙΑΔΗΣ ΚΩΝΣΤΑΝΤΙΝΟΣ",
         "address": "ΜΑΚΕΔΟΝΙΑΣ 41",
         "postalCode": "55134",
-        "city": "ΘΕΣΣΑΛΟΝΙΚΗΣ",
+        "city": "ΘΕΣΣΑΛΟΝΙΚΗ",
         "supplyNumber": "2 21849307-02 5"
       },
       "correct": {
@@ -1821,11 +1821,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 7901,
-      "inputTokens": 11408,
-      "outputTokens": 687,
-      "usd": 0.0014843,
-      "eur": 0.0013802306118653525,
+      "latencyMs": 7257,
+      "inputTokens": 11542,
+      "outputTokens": 650,
+      "usd": 0.0014792,
+      "eur": 0.0013754881904407663,
       "error": null
     },
     {
@@ -1836,7 +1836,7 @@
         "fullName": "ΓΕΩΡΓΙΑΔΗΣ ΚΩΝΣΤΑΝΤΙΝΟΣ",
         "address": "ΜΑΚΕΔΟΝΙΑΣ 41",
         "postalCode": "55134",
-        "city": "ΘΕΣΣΑΛΟΝΙΚΗΣ",
+        "city": "ΘΕΣΣΑΛΟΝΙΚΗ",
         "supplyNumber": "2 21849307-02 5"
       },
       "correct": {
@@ -1846,11 +1846,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 7551,
-      "inputTokens": 11408,
-      "outputTokens": 677,
-      "usd": 0.0014793,
-      "eur": 0.0013755811790961503,
+      "latencyMs": 12097,
+      "inputTokens": 11542,
+      "outputTokens": 852,
+      "usd": 0.0015802000000000001,
+      "eur": 0.00146940673237865,
       "error": null
     },
     {
@@ -1871,11 +1871,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 7963,
-      "inputTokens": 3851,
-      "outputTokens": 1023,
-      "usd": 0.0008966,
-      "eur": 0.0008337362841733309,
+      "latencyMs": 6647,
+      "inputTokens": 3985,
+      "outputTokens": 805,
+      "usd": 0.000801,
+      "eur": 0.0007448391296261856,
       "error": null
     },
     {
@@ -1886,7 +1886,7 @@
         "fullName": "ΓΕΩΡΓΙΑΔΗΣ ΚΩΝΣΤΑΝΤΙΝΟΣ",
         "address": "ΜΑΚΕΔΟΝΙΑΣ 41",
         "postalCode": "55134",
-        "city": "ΘΕΣΣΑΛΟΝΙΚΗΣ",
+        "city": "ΘΕΣΣΑΛΟΝΙΚΗ",
         "supplyNumber": "2 21849307-02 5"
       },
       "correct": {
@@ -1896,11 +1896,11 @@
         "city": true,
         "supplyNumber": true
       },
-      "latencyMs": 8296,
-      "inputTokens": 12086,
-      "outputTokens": 770,
-      "usd": 0.0015936000000000001,
-      "eur": 0.0014818672122001119,
+      "latencyMs": 8406,
+      "inputTokens": 12220,
+      "outputTokens": 697,
+      "usd": 0.0015705,
+      "eur": 0.0014603868328063978,
       "error": null
     }
   ]
