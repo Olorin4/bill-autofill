@@ -1,0 +1,44 @@
+{
+  "name": "bill-autofill",
+  "version": "0.1.0",
+  "description": "Upload a Greek electricity bill; a vision LLM fills the contract form for review.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "author": "Nikolaos Kalaitzidis",
+  "engines": {
+    "node": ">=26"
+  },
+  "scripts": {
+    "dev": "concurrently -n api,web \"tsx watch src/server/index.ts\" \"vite\"",
+    "build": "vite build",
+    "start": "vite build && NODE_ENV=production tsx src/server/index.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "samples": "tsx scripts/run-samples.ts",
+    "variants": "tsx scripts/make-variants.ts",
+    "bench": "tsx scripts/bench.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.20.0",
+    "@hono/node-server": "^2.1.12",
+    "hono": "^5.0.3",
+    "mupdf": "^1.28.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sharp": "^0.35.6",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "concurrently": "^10.1.0",
+    "pdf-lib": "^1.17.1",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.3",
+    "vitest": "^5.1.2"
+  }
+}

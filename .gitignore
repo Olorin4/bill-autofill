@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+node_modules/
+__pycache__/
+.venv/
+# Sample bills are third-party material: keep them out of the public repo
+samples/*
+!samples/README.md
+docs/assignment.md
+tests/fixtures/expected.json
+dist/
+samples/variants/
