@@ -1,11 +1,32 @@
 import { ExtractionError, type Extractor, type ModelCall } from "./claude";
 import { prepareBill, type UploadedFile } from "./ingest";
+import { normalizeGreek } from "./postal";
 import { computeCost, sumCosts } from "./pricing";
 import { FIELD_NAMES, type ExtractResponse, type FieldMeta, type FieldName, type StepMetrics } from "./types";
-import { validateFields, type ValidationResult } from "./validate";
+import type { ModelExtraction } from "./schema";
+import { fixHomoglyphs, validateFields, type ValidationResult } from "./validate";
 
 const ARREARS_WARNING =
   "Υπάρχει ανεξόφλητο υπόλοιπο ή ειδοποίηση διακοπής· ελέγξτε πριν την αλλαγή παρόχου.";
+const fathersNameWarning = (name: string) =>
+  `Το όνομα του πελάτη περιέχει το πατρώνυμο (${name}). Να επιβεβαιωθεί το πραγματικό πρώτο όνομα.`;
+const mailingWarning = (address: string) =>
+  `Η διεύθυνση αλληλογραφίας (${address}) διαφέρει από τη διεύθυνση παροχής. Χρησιμοποιήθηκε η διεύθυνση παροχής.`;
+
+/**
+ * The model's free-text notes, minus any that repeat what the code already warns about in fixed
+ * wording (the father's name, the mailing address), with Latin look-alike letters corrected.
+ */
+function modelNotes(x: ModelExtraction): string[] {
+  const father = x.fathersName?.trim() ? normalizeGreek(x.fathersName) : null;
+  const repeats = (note: string) => {
+    const n = normalizeGreek(note);
+    if (father && (n.includes(father) || n.includes("ΠΑΤΡΩΝΥΜ"))) return true;
+    return Boolean(x.mailingAddress?.trim()) && n.includes("ΑΛΛΗΛΟΓΡΑΦ");
+  };
+  return x.notes.filter((note) => !repeats(note)).map((note) => fixHomoglyphs(note).value);
+}
+
 const FALLBACK_FAILED = "Ο έλεγχος με το δεύτερο μοντέλο απέτυχε· ελέγξτε προσεκτικά τα επισημασμένα πεδία.";
 
 export interface ExtractDeps {
@@ -75,7 +96,14 @@ export async function runExtraction(files: UploadedFile[], deps: ExtractDeps): P
     };
   }
 
-  const warnings = [...bill.warnings, ...x.notes, ...(x.arrearsNotice ? [ARREARS_WARNING] : []), ...extraWarnings];
+  const warnings = [
+    ...bill.warnings,
+    ...(x.fathersName?.trim() ? [fathersNameWarning(x.fathersName.trim())] : []),
+    ...(x.mailingAddress?.trim() ? [mailingWarning(x.mailingAddress.trim())] : []),
+    ...modelNotes(x),
+    ...(x.arrearsNotice ? [ARREARS_WARNING] : []),
+    ...extraWarnings,
+  ];
   const sum = (pick: (s: StepMetrics) => number) => steps.reduce((n, s) => n + pick(s), 0);
 
   return {

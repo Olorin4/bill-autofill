@@ -73,7 +73,9 @@ run**, and reviewed by the user. Scoring rules, fixed in advance:
 - Name: correct in either order (surname first or last).
 - Supply number: compared as digits only.
 - A field may list several acceptable values. Bill 3's city accepts both
-  ΘΕΣΣΑΛΟΝΙΚΗ and ΚΑΛΑΜΑΡΙΑ (ΤΚ 55134 is Kalamaria; either works on a contract).
+  ΘΕΣΣΑΛΟΝΙΚΗ and ΚΑΛΑΜΑΡΙΑ (ΤΚ 55134 is Kalamaria; either works on a contract),
+  but only in the nominative: the bill prints ΘΕΣΣΑΛΟΝΙΚΗΣ, which a form does not
+  take.
   Bill 2's address accepts only ΣΜΥΡΝΗΣ 22.
 - 3 bills × 5 fields = 15 scored cells per model on the originals, plus the same on
   the generated photo variants (below).
@@ -180,12 +182,15 @@ The prompt carries the domain rules, written once, not per supplier:
   name parts, the part right after the surname is the father's name (πατρώνυμο)
   and the last is the first name (bill 3: ΓΕΩΡΓΙΑΔΗΣ ΑΝΔΡΕΑΣ-ΚΩΝΣΤΑΝΤΙΝΟΣ =
   Konstantinos Georgiadis, son of Andreas). The father's name is left out and
-  noted, with low confidence, since a double first name looks the same.
+  returned in its own field (`fathersName`), with low confidence, since a double
+  first name looks the same. The code, not the model, writes the one warning
+  about it, and drops model notes that repeat it.
 - Address, ΤΚ, city: **from the supply address** (Διεύθυνση Παροχής / Ακινήτου /
   Δ/νση Μετρητή / Διεύθυνση Ακινήτου), never the mailing block, unless they are the
   same. Street and number only in "Διεύθυνση".
 - City / area: the place name as printed on the supply address, with abbreviations
-  expanded where obvious (ΑΓ.ΑΝΑΡΓΥΡΟΙ → ΑΓΙΟΙ ΑΝΑΡΓΥΡΟΙ). If supply and mailing
+  expanded where obvious (ΑΓ.ΑΝΑΡΓΥΡΟΙ → ΑΓΙΟΙ ΑΝΑΡΓΥΡΟΙ), in the nominative: bills
+  often print the genitive (ΘΕΣΣΑΛΟΝΙΚΗΣ, ΑΘΗΝΩΝ). If supply and mailing
   disagree on the place name, prefer the supply address and say so in `notes`.
 - Supply number (Αριθμός Παροχής): the ΔΕΔΔΗΕ number, never the account,
   contract, meter or payment code. Return the digits as printed; normalization is
@@ -200,7 +205,10 @@ never invents a value; it marks the field for the user.
 - **ΤΚ:** exactly 5 digits after removing spaces.
 - **ΤΚ ↔ city:** the first digits of a Greek postal code map to an area (e.g.
   10–19 Attica, 54–57 Thessaloniki). A small, hand-curated prefix table checks that
-  the city is plausible for the ΤΚ. A mismatch is a warning, not an error.
+  the city is plausible for the ΤΚ. A mismatch is a warning, not an error. The
+  same table lists each city's genitive forms, so a city the model returns in the
+  genitive (ΘΕΣΣΑΛΟΝΙΚΗΣ, ΑΘΗΝΩΝ) is written in the nominative even if the
+  prompt's rule slips.
 - **Supply number:** normalize to digits and check the shape of a ΔΕΔΔΗΕ supply
   number (`D DDDDDDDD-DD D`: 1 + 8 + 2 + 1 check digit = 12 digits). Show it
   formatted. If only 11 digits are present (bill 2), keep it and warn "check digit

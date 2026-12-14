@@ -33,10 +33,56 @@ test("low confidence is passed through", async () => {
 });
 
 test("arrears notice and model notes become general warnings", async () => {
-  const { extract } = fakeExtractor(sampleExtraction({ arrearsNotice: true, notes: ["Η διεύθυνση αλληλογραφίας διαφέρει."] }));
+  const { extract } = fakeExtractor(sampleExtraction({ arrearsNotice: true, notes: ["Ο αριθμός παροχής διαβάστηκε από τη δεύτερη σελίδα."] }));
   const r = await runExtraction(await upload(), { extract, effort: "low" });
-  expect(r.warnings).toContain("Η διεύθυνση αλληλογραφίας διαφέρει.");
+  expect(r.warnings).toContain("Ο αριθμός παροχής διαβάστηκε από τη δεύτερη σελίδα.");
   expect(r.warnings.some((w) => w.includes("ανεξόφλητο"))).toBe(true);
+});
+
+test("a father's name in the holder's name gets one fixed warning, in the code's own words", async () => {
+  const { extract } = fakeExtractor(sampleExtraction({ fathersName: "ΑΝΔΡΕΑΣ", mailingAddress: null, notes: [] }));
+  const r = await runExtraction(await upload(), { extract, effort: "low" });
+  expect(r.warnings).toEqual(["Το όνομα του πελάτη περιέχει το πατρώνυμο (ΑΝΔΡΕΑΣ). Να επιβεβαιωθεί το πραγματικό πρώτο όνομα."]);
+});
+
+test("model notes that repeat the father's name are dropped, other notes are kept", async () => {
+  const notes = [
+    "Πατρώνυμο: ΑΝΔΡΕΑΣ",
+    "Το όνομα του πελάτη είναι τριμερές (ΓΕΩΡΓΙΑΔΗΣ ΑΝΔΡΕΑΣ-ΚΩΝΣΤΑΝΤΙΝΟΣ).",
+    "Η διεύθυνση αλληλογραφίας διαφέρει.",
+  ];
+  const { extract } = fakeExtractor(sampleExtraction({ fathersName: "ΑΝΔΡΕΑΣ", mailingAddress: null, notes }));
+  const r = await runExtraction(await upload(), { extract, effort: "low" });
+  expect(r.warnings).toEqual([
+    "Το όνομα του πελάτη περιέχει το πατρώνυμο (ΑΝΔΡΕΑΣ). Να επιβεβαιωθεί το πραγματικό πρώτο όνομα.",
+    "Η διεύθυνση αλληλογραφίας διαφέρει.",
+  ]);
+});
+
+test("without a father's name, notes pass through untouched", async () => {
+  const { extract } = fakeExtractor(sampleExtraction({ fathersName: null, mailingAddress: null, notes: ["Πατρώνυμο δεν αναγράφεται."] }));
+  const r = await runExtraction(await upload(), { extract, effort: "low" });
+  expect(r.warnings).toEqual(["Πατρώνυμο δεν αναγράφεται."]);
+});
+
+test("a different mailing address gets one fixed warning; model notes about it are dropped", async () => {
+  const notes = [
+    "Η διεύθυνση αλληλογραφίας διαφέρει από τη διεύθυνση παροχής: η αλληλογραφία αναφέρει ΚΑΛΑΜΑΡΙΑ. Xρησιμοποιήθηκε η διεύθυνση παροχής",
+    "Η διεύθυνση παροχής και η διεύθυνση αλληλογραφίας δίνουν διαφορετική περιοχή για τον ΤΚ 55134.",
+  ];
+  const { extract } = fakeExtractor(
+    sampleExtraction({ fathersName: null, mailingAddress: "ΜΑΚΕΔΟΝΙΑΣ 41, 55134 ΚΑΛΑΜΑΡΙΑ", notes }),
+  );
+  const r = await runExtraction(await upload(), { extract, effort: "low" });
+  expect(r.warnings).toEqual([
+    "Η διεύθυνση αλληλογραφίας (ΜΑΚΕΔΟΝΙΑΣ 41, 55134 ΚΑΛΑΜΑΡΙΑ) διαφέρει από τη διεύθυνση παροχής. Χρησιμοποιήθηκε η διεύθυνση παροχής.",
+  ]);
+});
+
+test("Latin look-alike letters in a model note are corrected", async () => {
+  const { extract } = fakeExtractor(sampleExtraction({ fathersName: null, mailingAddress: null, notes: ["Xρησιμοποιήθηκε ο αριθμός της πρώτης σελίδας."] }));
+  const r = await runExtraction(await upload(), { extract, effort: "low" });
+  expect(r.warnings).toEqual(["Χρησιμοποιήθηκε ο αριθμός της πρώτης σελίδας."]);
 });
 
 test("metrics include tokens, timing and the cost formula", async () => {

@@ -1,4 +1,4 @@
-import { checkCityPostalCode } from "./postal";
+import { checkCityPostalCode, toNominative } from "./postal";
 import { FIELD_NAMES, type FieldName, type FormFields } from "./types";
 
 const MSG = {
@@ -77,6 +77,7 @@ export function validateFields(input: Record<FieldName, string | null>): Validat
       if (fixed.changed) warnings[name].push(MSG.homoglyphs);
       value = fixed.value;
     }
+    if (name === "city") value = toNominative(value);
     if (name === "postalCode") value = value.replace(/\s/g, "");
     if (name === "supplyNumber" && value) {
       const s = normalizeSupplyNumber(value);

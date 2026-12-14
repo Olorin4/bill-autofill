@@ -12,6 +12,8 @@ const extraction: ModelExtraction = {
   city: field("ΑΓΙΟΙ ΑΝΑΡΓΥΡΟΙ"),
   supplyNumber: field("1-07214837-09"),
   supplier: "NRG",
+  fathersName: null,
+  mailingAddress: "ΣΜΥΡΝΗΣ 14, 13561 ΑΓ.ΑΝΑΡΓΥΡΟΙ",
   arrearsNotice: false,
   notes: [],
 };

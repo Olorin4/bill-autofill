@@ -16,6 +16,10 @@ export const ExtractionSchema = z.object({
   city: ModelField,
   supplyNumber: ModelField,
   supplier: z.string().nullable(),
+  /** The father's name left out of fullName, if the holder was printed with one. */
+  fathersName: z.string().nullable(),
+  /** The mailing address as printed, when it differs from the supply address. */
+  mailingAddress: z.string().nullable(),
   arrearsNotice: z.boolean(),
   notes: z.array(z.string()),
 });

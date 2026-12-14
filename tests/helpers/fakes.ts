@@ -17,6 +17,8 @@ export function sampleExtraction(overrides: Partial<ModelExtraction> = {}): Mode
     city: field("ΘΕΣΣΑΛΟΝΙΚΗ"),
     supplyNumber: field("221849307-02 5"),
     supplier: "Protergia",
+    fathersName: "ΑΝΔΡΕΑΣ",
+    mailingAddress: "ΜΑΚΕΔΟΝΙΑΣ 41, 55134 ΚΑΛΑΜΑΡΙΑ",
     arrearsNotice: false,
     notes: [],
     ...overrides,

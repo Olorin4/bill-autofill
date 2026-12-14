@@ -1,5 +1,5 @@
 import { expect, test } from "vitest";
-import { checkCityPostalCode } from "../src/extract/postal";
+import { checkCityPostalCode, toNominative } from "../src/extract/postal";
 import { fixHomoglyphs, normalizeSupplyNumber, validateFields } from "../src/extract/validate";
 
 test("formats 12-digit supply number", () =>
@@ -28,6 +28,32 @@ test("city/postcode plausibility", () => {
   expect(checkCityPostalCode("ΚΑΛΑΜΑΡΙΑ", "55134")).toBeNull();
   expect(checkCityPostalCode("ΑΘΗΝΑ", "55134")).toMatch(/δεν ταιριάζει/);
   expect(checkCityPostalCode("ΑΓΙΟΙ ΑΝΑΡΓΥΡΟΙ", "13561")).toBeNull();
+});
+
+test("a known city in the genitive is written in the nominative", () => {
+  expect(toNominative("ΘΕΣΣΑΛΟΝΙΚΗΣ")).toBe("ΘΕΣΣΑΛΟΝΙΚΗ");
+  expect(toNominative("Θεσσαλονίκης")).toBe("ΘΕΣΣΑΛΟΝΙΚΗ");
+  expect(toNominative("ΚΑΛΑΜΑΡΙΑΣ")).toBe("ΚΑΛΑΜΑΡΙΑ");
+  expect(toNominative("ΑΘΗΝΩΝ")).toBe("ΑΘΗΝΑ");
+  expect(toNominative("ΑΘΗΝΑΙΩΝ")).toBe("ΑΘΗΝΑ");
+  expect(toNominative("ΠΕΙΡΑΙΩΣ")).toBe("ΠΕΙΡΑΙΑΣ");
+  expect(toNominative("ΠΑΤΡΩΝ")).toBe("ΠΑΤΡΑ");
+  expect(toNominative("ΗΡΑΚΛΕΙΟΥ")).toBe("ΗΡΑΚΛΕΙΟ");
+});
+
+test("a nominative or unknown city is left as written", () => {
+  expect(toNominative("ΘΕΣΣΑΛΟΝΙΚΗ")).toBe("ΘΕΣΣΑΛΟΝΙΚΗ");
+  expect(toNominative("ΑΓΙΟΙ ΑΝΑΡΓΥΡΟΙ")).toBe("ΑΓΙΟΙ ΑΝΑΡΓΥΡΟΙ");
+  expect(toNominative("Νέα Σμύρνη")).toBe("Νέα Σμύρνη");
+});
+
+test("validateFields returns the city in the nominative and still checks its ΤΚ", () => {
+  const ok = validateFields({ fullName: "Α Β", address: "Χ 1", postalCode: "55134", city: "ΘΕΣΣΑΛΟΝΙΚΗΣ", supplyNumber: "100527419036" });
+  expect(ok.fields.city).toBe("ΘΕΣΣΑΛΟΝΙΚΗ");
+  expect(ok.failed).toEqual([]);
+  const bad = validateFields({ fullName: "Α Β", address: "Χ 1", postalCode: "55134", city: "ΑΘΗΝΩΝ", supplyNumber: "100527419036" });
+  expect(bad.fields.city).toBe("ΑΘΗΝΑ");
+  expect(bad.failed).toEqual(["city"]);
 });
 
 test("validateFields: errors block, warnings do not", () => {
