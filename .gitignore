@@ -8,6 +8,9 @@ __pycache__/
 samples/*
 !samples/README.md
 docs/assignment.md
+# Written answers are sent privately, not published
+docs/part-b.md
+docs/part-b.pdf
 tests/fixtures/expected.json
 dist/
 samples/variants/
