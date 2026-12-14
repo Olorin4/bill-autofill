@@ -32,5 +32,5 @@ export function readConfig(env: Record<string, string | undefined>): AppConfig {
   if (!EFFORTS.includes(effort)) throw new Error(`BILL_EFFORT must be one of ${EFFORTS.join(", ")}; got "${env.BILL_EFFORT}".`);
 
   // Localhost by default: the server spends the owner's API key, and has no login.
-  return { model, fallbackModel, effort, host: env.HOST || "127.0.0.1", port: Number(env.PORT || 3000) };
+  return { model, fallbackModel, effort, host: env.HOST || "127.0.0.1", port: Number(env.PORT || 4200) };
 }

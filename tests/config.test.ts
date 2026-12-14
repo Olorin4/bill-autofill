@@ -7,7 +7,7 @@ test("defaults: Haiku then Opus, low effort, localhost only", () => {
     fallbackModel: "claude-opus-5-5",
     effort: "low",
     host: "127.0.0.1",
-    port: 3000,
+    port: 4200,
   });
 });
 

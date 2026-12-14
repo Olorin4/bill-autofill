@@ -24,12 +24,12 @@ Needs Node 26 and an Anthropic API key.
 ```bash
 cp .env.example .env      # then put your key in ANTHROPIC_API_KEY
 npm install
-npm start                 # builds the page and serves it on http://localhost:3000
+npm start                 # builds the page and serves it on http://localhost:4200
 ```
 
 | Command | What it does |
 |---|---|
-| `npm run dev` | API with reload on :3000, page with hot reload on :5173 |
+| `npm run dev` | API on :4200, restarted by nodemon when server code or `.env` changes; page with hot reload on :4201 (open this one) |
 | `npm test` | Unit and HTTP tests (no network, no API key) |
 | `npm run typecheck` | TypeScript, strict |
 | `npm run samples` | Runs the 3 sample bills through the app's pipeline → `results/samples.json` |
@@ -45,7 +45,7 @@ The key is read from the environment only (`.env` is git-ignored). Settings, in
 | `BILL_MODEL` | `claude-haiku-5-5` | reads every bill |
 | `BILL_FALLBACK_MODEL` | `claude-opus-5-5` | rereads a bill whose fields fail a check; empty turns it off |
 | `BILL_EFFORT` | `low` | Claude effort level |
-| `HOST` / `PORT` | `127.0.0.1` / `3000` | localhost only by default: the server spends your key and has no login |
+| `HOST` / `PORT` | `127.0.0.1` / `4200` | localhost only by default: the server spends your key and has no login |
 | `OPENROUTER_API_KEY` | – | only for the benchmark's non-Claude models |
 
 The sample bills are not in the repository. Put PDFs in `samples/` to run the

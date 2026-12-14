@@ -141,7 +141,7 @@ test("a request without the app's header is refused before the model is called",
 test("a foreign Host is refused when the server is local-only (DNS rebinding)", async () => {
   const { extract, calls } = fakeExtractor();
   const app = createApp({ extract, effort: "low", allowedHosts: ["localhost", "127.0.0.1"] });
-  const ok = await postJson(app, "/api/submit", good).set("Host", "127.0.0.1:3000");
+  const ok = await postJson(app, "/api/submit", good).set("Host", "127.0.0.1:4200");
   expect(ok.status).toBe(200);
   const res = await postJson(app, "/api/submit", good).set("Host", "evil.example");
   expect(res.status).toBe(403);
