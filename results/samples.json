@@ -1,0 +1,223 @@
+{
+  "generatedAt": "2026-12-14T16:49:01.873Z",
+  "model": "claude-haiku-5-5",
+  "fallbackModel": "claude-opus-5-5",
+  "effort": "low",
+  "priceSource": "https://platform.claude.com/docs/en/about-claude/pricing (checked 2026-12-14)",
+  "fxSource": "ECB euro reference rate USD/EUR, 2026-12-14",
+  "notes": [
+    "A bill goes to fallbackModel only when a field fails a check (see docs/design.md); answeredBy says which model filled the form.",
+    "latencyMs is the model API call(s) only; preprocessMs (PDF rendering and resizing) is reported separately.",
+    "outputTokens include thinking tokens, which are billed as output.",
+    "All personal data in the sample bills is fictional."
+  ],
+  "bills": [
+    {
+      "file": "logariasmos_1.pdf",
+      "supplier": "ΔΕΗ",
+      "pages": 2,
+      "fields": {
+        "fullName": "ΠΑΠΑΔΑΚΗΣ ΝΙΚΟΛΑΟΣ",
+        "address": "ΛΕΥΚΑΔΟΣ 27",
+        "postalCode": "11362",
+        "city": "ΑΘΗΝΑ",
+        "supplyNumber": "1 00527419-03 6"
+      },
+      "fieldMeta": {
+        "fullName": {
+          "confidence": "high",
+          "sourceLabel": null,
+          "warnings": []
+        },
+        "address": {
+          "confidence": "high",
+          "sourceLabel": "Διεύθυνση ακινήτου",
+          "warnings": []
+        },
+        "postalCode": {
+          "confidence": "high",
+          "sourceLabel": "Διεύθυνση ακινήτου",
+          "warnings": []
+        },
+        "city": {
+          "confidence": "high",
+          "sourceLabel": "Διεύθυνση ακινήτου",
+          "warnings": []
+        },
+        "supplyNumber": {
+          "confidence": "high",
+          "sourceLabel": "Αριθμός παροχής",
+          "warnings": []
+        }
+      },
+      "warnings": [
+        "Υπάρχει προηγούμενο ανεξόφλητο ποσό 325,00€ και ειδοποίηση διακοπής ρεύματος.",
+        "Η διεύθυνση αλληλογραφίας ταυτίζεται με τη διεύθυνση του ακινήτου.",
+        "Υπάρχει ανεξόφλητο υπόλοιπο ή ειδοποίηση διακοπής· ελέγξτε πριν την αλλαγή παρόχου."
+      ],
+      "answeredBy": "claude-haiku-5-5",
+      "escalation": null,
+      "metrics": {
+        "latencyMs": 6362,
+        "preprocessMs": 610,
+        "inputTokens": 9276,
+        "outputTokens": 1081,
+        "cost": {
+          "usd": 0.0014681,
+          "eur": 0.0013651664496931375,
+          "formula": "(9,276 × $0.10 + 1,081 × $0.50) / 1,000,000 = $0.0015 → $0.0015 / 1.0754 USD/EUR = €0.0014"
+        },
+        "steps": [
+          {
+            "model": "claude-haiku-5-5",
+            "latencyMs": 6362,
+            "inputTokens": 9276,
+            "outputTokens": 1081,
+            "eur": 0.0013651664496931375
+          }
+        ]
+      }
+    },
+    {
+      "file": "logariasmos_2.pdf",
+      "supplier": "NRG",
+      "pages": 2,
+      "fields": {
+        "fullName": "ΚΑΡΑΓΙΑΝΝΗ ΜΑΡΙΑ",
+        "address": "ΣΜΥΡΝΗΣ 22",
+        "postalCode": "13561",
+        "city": "ΑΓΙΟΙ ΑΝΑΡΓΥΡΟΙ",
+        "supplyNumber": "1 07214837-09"
+      },
+      "fieldMeta": {
+        "fullName": {
+          "confidence": "high",
+          "sourceLabel": "ΚΑΡΑΓΙΑΝΝΗ ΜΑΡΙΑ",
+          "warnings": []
+        },
+        "address": {
+          "confidence": "high",
+          "sourceLabel": "Δ/νση Μετρητή",
+          "warnings": []
+        },
+        "postalCode": {
+          "confidence": "high",
+          "sourceLabel": "Δ/νση Μετρητή",
+          "warnings": []
+        },
+        "city": {
+          "confidence": "low",
+          "sourceLabel": "Δ/νση Μετρητή",
+          "warnings": []
+        },
+        "supplyNumber": {
+          "confidence": "low",
+          "sourceLabel": "Αρ. Παροχής:",
+          "warnings": [
+            "Λείπει το τελευταίο ψηφίο ελέγχου· επιβεβαιώστε με τον πελάτη."
+          ]
+        }
+      },
+      "warnings": [
+        "Η διεύθυνση αλληλογραφίας (ΣΜΥΡΝΗΣ 14) διαφέρει από τη διεύθυνση παροχής (ΣΜΥΡΝΗΣ 22). Χρησιμοποιήθηκε η διεύθυνση παροχής.",
+        "Ο αριθμός παροχής εμφανίζεται με 11 ψηφία αντί για 12. Ελέγξτε αν λείπει το τελευταίο ψηφίο.",
+        "Η ονομασία της περιοχής είναι γραμμένη ως «ΑΓ.ΑΝΑΡΓΥΡΟΙ» και αποδόθηκε ως ΑΓΙΟΙ ΑΝΑΡΓΥΡΟΙ. Επιβεβαιώστε την ορθογραφία."
+      ],
+      "answeredBy": "claude-haiku-5-5",
+      "escalation": null,
+      "metrics": {
+        "latencyMs": 9041,
+        "preprocessMs": 445,
+        "inputTokens": 9420,
+        "outputTokens": 1808,
+        "cost": {
+          "usd": 0.001846,
+          "eur": 0.0017165705783894366,
+          "formula": "(9,420 × $0.10 + 1,808 × $0.50) / 1,000,000 = $0.0018 → $0.0018 / 1.0754 USD/EUR = €0.0017"
+        },
+        "steps": [
+          {
+            "model": "claude-haiku-5-5",
+            "latencyMs": 9041,
+            "inputTokens": 9420,
+            "outputTokens": 1808,
+            "eur": 0.0017165705783894366
+          }
+        ]
+      }
+    },
+    {
+      "file": "logariasmos_3.pdf",
+      "supplier": "Protergia",
+      "pages": 3,
+      "fields": {
+        "fullName": "ΓΕΩΡΓΙΑΔΗΣ ΚΩΝΣΤΑΝΤΙΝΟΣ",
+        "address": "ΜΑΚΕΔΟΝΙΑΣ 41",
+        "postalCode": "55134",
+        "city": "ΘΕΣΣΑΛΟΝΙΚΗΣ",
+        "supplyNumber": "2 21849307-02 5"
+      },
+      "fieldMeta": {
+        "fullName": {
+          "confidence": "low",
+          "sourceLabel": null,
+          "warnings": []
+        },
+        "address": {
+          "confidence": "high",
+          "sourceLabel": "Διεύθυνση Παροχής",
+          "warnings": []
+        },
+        "postalCode": {
+          "confidence": "high",
+          "sourceLabel": "Διεύθυνση Παροχής",
+          "warnings": []
+        },
+        "city": {
+          "confidence": "low",
+          "sourceLabel": "Διεύθυνση Παροχής",
+          "warnings": []
+        },
+        "supplyNumber": {
+          "confidence": "high",
+          "sourceLabel": "Αριθμός Παροχής",
+          "warnings": []
+        }
+      },
+      "warnings": [
+        "Πατρώνυμο: ΑΝΔΡΕΑΣ",
+        "Η διεύθυνση αλληλογραφίας (ΚΑΛΑΜΑΡΙΑ) διαφέρει από τη διεύθυνση παροχής (ΘΕΣΣΑΛΟΝΙΚΗΣ). Χρησιμοποιήθηκε η διεύθυνση παροχής.",
+        "Ο ΤΚ 55134 αντιστοιχεί στην ΚΑΛΑΜΑΡΙΑ στη διεύθυνση αλληλογραφίας· επιβεβαιώστε την περιοχή."
+      ],
+      "answeredBy": "claude-haiku-5-5",
+      "escalation": null,
+      "metrics": {
+        "latencyMs": 8256,
+        "preprocessMs": 745,
+        "inputTokens": 13095,
+        "outputTokens": 1462,
+        "cost": {
+          "usd": 0.0020405,
+          "eur": 0.0018974335131114008,
+          "formula": "(13,095 × $0.10 + 1,462 × $0.50) / 1,000,000 = $0.0020 → $0.0020 / 1.0754 USD/EUR = €0.0019"
+        },
+        "steps": [
+          {
+            "model": "claude-haiku-5-5",
+            "latencyMs": 8256,
+            "inputTokens": 13095,
+            "outputTokens": 1462,
+            "eur": 0.0018974335131114008
+          }
+        ]
+      }
+    }
+  ],
+  "totals": {
+    "latencyMs": 23659,
+    "inputTokens": 31791,
+    "outputTokens": 4351,
+    "usd": 0.0053546,
+    "eur": 0.004979170541193975
+  }
+}

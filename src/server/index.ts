@@ -1,0 +1,37 @@
+import { serve } from "@hono/node-server";
+import { serveStatic } from "@hono/node-server/serve-static";
+import { createClaudeExtractor } from "../extract/claude";
+import { createApp } from "./app";
+import { readConfig } from "./config";
+
+try {
+  process.loadEnvFile(); // .env, if present
+} catch {
+  // no .env file: rely on the real environment
+}
+
+let config;
+try {
+  config = readConfig(process.env);
+} catch (e) {
+  console.error((e as Error).message);
+  process.exit(1);
+}
+const { model, fallbackModel, effort, host, port } = config;
+
+const app = createApp({
+  extract: createClaudeExtractor({ model, effort }),
+  fallback: fallbackModel ? createClaudeExtractor({ model: fallbackModel, effort }) : undefined,
+  effort,
+});
+
+if (process.env.NODE_ENV === "production") {
+  app.use("/*", serveStatic({ root: "./dist/web" }));
+  app.get("*", serveStatic({ path: "./dist/web/index.html" }));
+}
+
+serve({ fetch: app.fetch, hostname: host, port }, () =>
+  console.log(
+    `Bill Autofill on http://${host}:${port} (model ${model}${fallbackModel ? ` → ${fallbackModel} on failed checks` : ""}, effort ${effort})`,
+  ),
+);

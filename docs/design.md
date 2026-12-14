@@ -1,6 +1,6 @@
 # Bill Autofill: design
 
-Date: 2026-12-14. Status: draft for approval (reviewer questions folded in).
+Date: 2026-12-14. Status: implemented (see the two-step decision under "Model and provider").
 
 ## Why
 
@@ -56,7 +56,7 @@ PDFs of 2–3 pages and are built to test edge cases:
 
 | | Bill 1: ΔΕΗ | Bill 2: NRG | Bill 3: Protergia |
 |---|---|---|---|
-| Name | ΠΑΠΑΔΑΚΗΣ ΝΙΚΟΛΑΟΣ | ΚΑΡΑΓΙΑΝΝΗ ΜΑΡΙΑ | ΓΕΩΡΓΙΑΔΗΣ ΑΝΔΡΕΑΣ-ΚΩΝΣΤΑΝΤΙΝΟΣ |
+| Name | ΠΑΠΑΔΑΚΗΣ ΝΙΚΟΛΑΟΣ | ΚΑΡΑΓΙΑΝΝΗ ΜΑΡΙΑ | ΓΕΩΡΓΙΑΔΗΣ ΚΩΝΣΤΑΝΤΙΝΟΣ (printed ΓΕΩΡΓΙΑΔΗΣ ΑΝΔΡΕΑΣ-ΚΩΝΣΤΑΝΤΙΝΟΣ; ΑΝΔΡΕΑΣ is the father's name) |
 | Supply address | ΛΕΥΚΑΔΟΣ 27, 113 62 ΑΘΗΝΑ (same as mailing) | **ΣΜΥΡΝΗΣ 22**, 13561 ΑΓ.ΑΝΑΡΓΥΡΟΙ (mailing is **ΣΜΥΡΝΗΣ 14**) | ΜΑΚΕΔΟΝΙΑΣ 41, 55134 **ΘΕΣΣΑΛΟΝΙΚΗΣ** (mailing says **ΚΑΛΑΜΑΡΙΑ**) |
 | Supply number | `1 00527419-03 6` | `1-07214837-09` (**check digit missing**) | `221849307-02 5` (no spaces) |
 | Other | Disconnection notice, €325 unpaid | | |
@@ -127,6 +127,17 @@ The user chose approach 1.
   pipeline and benchmark first, run it, the user picks the default, then produce
   `results/samples.json` and the README numbers with that model. If no pick is made,
   Opus 5.5 ships.
+- **Decision after the benchmark (user, 2026-12-14): two steps.** Haiku 5.5 reads
+  every bill (`BILL_MODEL`). The bill goes to Opus 5.5 (`BILL_FALLBACK_MODEL`) only
+  when a field **fails a check**: a required field is empty, the ΤΚ is not 5
+  digits, the supply number has an unexpected format, or the ΤΚ does not match a
+  known city; or when the Haiku call itself fails. Low confidence and a missing
+  check digit do **not** escalate: they describe the bill (a father's name, a
+  digit the bill never printed), and a stronger model cannot fix them. When Opus
+  runs, its answer replaces Haiku's; if Opus fails, Haiku's answer is kept with a
+  warning. Metrics report both calls and the reason; cost is the sum.
+  The benchmark shows the two-step setup's accuracy and cost, computed from the
+  runs it already has, with no extra API calls.
 - Structured output via `client.messages.parse` with a Zod schema
   (`output_config.format`). No assistant prefill (not supported on current models).
 - Thinking: Opus 5.5 always thinks; control it with `output_config.effort`. Start at
@@ -165,7 +176,11 @@ label the value was found under, e.g. "Διεύθυνση Παροχής"), and 
 
 The prompt carries the domain rules, written once, not per supplier:
 
-- Name: the account holder (δικαιούχος), as printed, surname first is fine.
+- Name: the account holder (δικαιούχος), surname and first name only. With three
+  name parts, the part right after the surname is the father's name (πατρώνυμο)
+  and the last is the first name (bill 3: ΓΕΩΡΓΙΑΔΗΣ ΑΝΔΡΕΑΣ-ΚΩΝΣΤΑΝΤΙΝΟΣ =
+  Konstantinos Georgiadis, son of Andreas). The father's name is left out and
+  noted, with low confidence, since a double first name looks the same.
 - Address, ΤΚ, city: **from the supply address** (Διεύθυνση Παροχής / Ακινήτου /
   Δ/νση Μετρητή / Διεύθυνση Ακινήτου), never the mailing block, unless they are the
   same. Street and number only in "Διεύθυνση".
