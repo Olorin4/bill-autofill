@@ -10,7 +10,8 @@ export default defineConfig(({ mode }) => {
     plugins: [react()],
     build: { outDir: "../../dist/web", emptyOutDir: true },
     // strictPort: if 4201 is taken, fail instead of quietly moving to another port.
-    server: { port: 4201, strictPort: true, proxy: { "/api": `http://localhost:${apiPort}` } },
+    // "/api/" with the slash: a bare "/api" prefix also catches the page's own module /api.ts.
+    server: { port: 4201, strictPort: true, proxy: { "/api/": `http://localhost:${apiPort}` } },
     test: { root: ".", include: ["tests/**/*.test.ts"] },
   };
 });
